@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brad Sebastian for Mavria</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="For Adam Blake, Seth Cohen and Nick Poradek. Four slides: the Content and Comms role, and the work behind it. From Brad Sebastian, The Woodlands, Texas.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bradsebastian.com/mavria/">
+<meta property="og:title" content="Brad Sebastian for Mavria">
+<meta property="og:description" content="For Adam Blake, Seth Cohen and Nick Poradek. Four slides: the Content and Comms role, and the work behind it. From Brad Sebastian, The Woodlands, Texas.">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet">
+<style>
+/* A four-slide portfolio brief. Everything specific to one application lives in the DECK object at the bottom. */
+:root{--space:#090E0C;--night:#0C1613;--ink:#201E1D;--ground:#F3F2F0;--paper:#FFFFFF;--forest:#0E5040;--deep:#1E7F5C;--lime:#9BEB58;--line:#DEDCD9;--mute:#5C5753;--soft:#B9C7BE;
+--disp:"Archivo","Arial Narrow",Arial,sans-serif;--body:"Archivo",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--space);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--disp);text-wrap:balance;margin:0}p{margin:0}a{color:inherit}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600}
+.slide{position:relative;min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:44px 0 56px}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 40px}
+.num{position:absolute;left:40px;bottom:22px;font-size:12px;letter-spacing:.14em;font-weight:600;opacity:.55}
+.dark{background:var(--space);color:#fff}.night{background:var(--night);color:#fff}.light{background:var(--ground)}
+.dark .eyebrow,.night .eyebrow{color:var(--lime)}.light .eyebrow{color:var(--deep)}
+h2{font-size:clamp(30px,3.6vw,48px);line-height:1.02;font-weight:850;font-stretch:112%;letter-spacing:-.01em;margin-top:10px}
+.lede{font-size:18px;max-width:62ch;margin-top:12px}
+.dark .lede,.night .lede{color:var(--soft)}.light .lede{color:var(--mute)}
+
+/* 1 overview */
+.s1 .grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;align-items:center}
+.s1 h1{font-size:clamp(40px,4.7vw,64px);line-height:.94;font-weight:900;font-stretch:118%;letter-spacing:-.02em;margin:16px 0 18px}
+.s1 h1 em{font-style:normal;color:var(--lime)}
+.s1 .who{font-size:19px;color:var(--soft);max-width:44ch}
+.s1 .who b{color:#fff;font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(4,auto);gap:26px;margin-top:30px;justify-content:start}
+.stats b{display:block;font-family:var(--disp);font-size:30px;font-weight:850;font-stretch:112%;color:var(--lime);line-height:1}
+.stats span{display:block;font-size:12.5px;color:var(--soft);max-width:15ch;margin-top:6px;line-height:1.35}
+.fit{list-style:none;margin:0;padding:0}
+.fit li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:18px;padding:15px 0;border-top:1px solid rgba(255,255,255,.14)}
+.fit li:last-child{border-bottom:1px solid rgba(255,255,255,.14)}
+.fit small{display:block;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--lime);margin-bottom:3px}
+.fit h3{font-size:17px;font-weight:800;font-stretch:108%;line-height:1.15}
+.fit p{font-size:14.5px;color:var(--soft);line-height:1.45}
+.cue{display:inline-block;margin-top:30px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--lime);text-decoration:none}
+
+/* 2 and 3 work grids */
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 22px;margin-top:22px}
+.tile{position:relative;display:block;text-align:left;font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;min-width:0}
+.tile.wide{grid-column:span 2}
+.shot{position:relative;display:grid;gap:3px;border-radius:6px;overflow:hidden;aspect-ratio:16/8.6;background:#111;box-shadow:0 18px 36px -24px rgba(0,0,0,.6)}
+.wide .shot{grid-template-columns:1fr 1fr;aspect-ratio:32/8.45}
+.shot figure{position:relative;margin:0;overflow:hidden;min-height:0}
+.shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:top left}
+.shot figcaption{position:absolute;left:8px;top:8px;background:rgba(9,14,12,.82);color:#fff;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;padding:4px 8px;border-radius:3px}
+.more{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;padding:16px 18px;background:linear-gradient(180deg,rgba(9,14,12,.35),rgba(9,14,12,.94) 55%);color:#fff;font-size:14px;line-height:1.42;opacity:0;transition:opacity .22s}
+.more em{font-style:normal;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--lime)}
+.tile:hover .more,.tile:focus-visible .more{opacity:1}
+.cap{margin-top:9px}
+.cap h3{font-size:16.5px;font-weight:800;font-stretch:108%;line-height:1.2}
+.cap span{display:block;font-size:12.5px;margin-top:1px}
+.tag{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+.light .cap span,.light .tag{color:var(--mute)}.night .cap span,.night .tag{color:var(--soft)}
+.mtext{display:none}
+.also{align-self:start;padding-top:2px}
+.also h3{font-size:16.5px;font-weight:800;font-stretch:108%;margin-bottom:8px}
+.also ul{list-style:none;margin:0;padding:0;font-size:14.5px}
+.also li{padding:7px 0;border-top:1px solid var(--line)}
+.also li b{font-weight:700}
+
+/* 4 close */
+.s4 .wrap{max-width:900px}
+.s4 h2{font-size:clamp(36px,5vw,66px)}
+.s4 p{font-size:19px;color:var(--soft);max-width:54ch;margin-top:18px}
+.s4 .c{display:flex;flex-wrap:wrap;gap:12px 30px;margin-top:30px;font-size:18px;font-weight:600}
+.s4 .c a{color:#fff;text-decoration-color:var(--lime);text-underline-offset:5px}
+
+/* dots */
+.dots{position:fixed;right:18px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:12px;z-index:5}
+.dots a{width:10px;height:10px;border-radius:50%;background:rgba(140,150,145,.55);display:block}
+.dots a[aria-current="true"]{background:var(--lime);box-shadow:0 0 0 3px rgba(9,14,12,.5)}
+
+/* viewer */
+dialog{border:0;padding:0;border-radius:8px;max-width:min(1100px,94vw);width:100%;background:var(--paper);color:var(--ink);box-shadow:0 40px 90px -30px #000}
+dialog::backdrop{background:rgba(9,14,12,.8)}
+.dv{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr)}
+.dv .pics{background:#111;display:grid;gap:3px;max-height:82vh;overflow:auto}
+.dv .pics img{display:block;width:100%}
+.dv .txt{padding:28px 26px;display:flex;flex-direction:column;gap:12px;font-size:15.5px}
+.dv .txt small{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--deep)}
+.dv .txt h3{font-size:24px;font-weight:850;font-stretch:110%;line-height:1.1}
+.dv .txt a{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--deep);text-underline-offset:4px}
+.dv .x{margin-top:auto;align-self:flex-start;font:inherit;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;background:var(--ink);color:#fff;border:0;border-radius:4px;padding:10px 16px;cursor:pointer}
+
+@media(min-width:900px) and (min-height:680px){html{scroll-snap-type:y proximity}.slide{scroll-snap-align:start}}
+@media screen and (max-width:899px){
+  .slide{min-height:0;padding:54px 0 60px}.wrap{padding:0 20px}.num{left:20px}
+  .s1 .grid{grid-template-columns:1fr;gap:34px}.stats{grid-template-columns:repeat(2,auto);gap:20px 30px}
+  .fit li{grid-template-columns:1fr;gap:4px}
+  .tiles{grid-template-columns:1fr;gap:26px}.tile.wide{grid-column:auto}.wide .shot{aspect-ratio:16/17;grid-template-columns:1fr;grid-template-rows:1fr 1fr}
+  .more{display:none}.mtext{display:block;font-size:14.5px;margin-top:6px}
+  .light .mtext{color:var(--mute)}.night .mtext{color:var(--soft)}
+  .dots{display:none}
+  .dv{grid-template-columns:1fr}.dv .pics{max-height:46vh}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@page{size:13.333in 7.5in;margin:0}
+@media print{html{scroll-snap-type:none}.slide{min-height:0;height:7.5in;overflow:hidden;break-after:page;break-inside:avoid;padding:.3in 0 .4in;-webkit-print-color-adjust:exact;print-color-adjust:exact}.dots,.cue,dialog{display:none!important}.shot{aspect-ratio:16/7.5}.wide .shot{aspect-ratio:32/7.35}.tiles{gap:14px 22px;margin-top:16px}.shot{box-shadow:none}}
+</style>
+</head>
+<body>
+<main id="deck"></main>
+<nav class="dots" aria-label="Slides"></nav>
+<dialog id="view"></dialog>
+
+<script>
+/* ---- One application = one DECK. Copy this file, change this object and the img folder. ---- */
+var DECK={
+  to:"For Adam Blake, Seth Cohen and Nick Poradek",
+  role:"Content & Comms Manager, Mavria",
+  headline:["I have done this job at ","four companies."],
+  who:"<b>Brad Sebastian.</b> Fifteen years of writing, websites, brand and press work for industrial and energy companies. I started as a newspaper reporter. I live in The Woodlands, minutes from your office.",
+  stats:[["$31M","qualified pipeline as the first marketer at IGS"],["3","product launches into North America at Raise3D"],["3","companies where I wrote the press releases"],["61","pages in the brand book I produced this year"]],
+  fitLabel:"Your posting",
+  fit:[
+    ["Run our website and socials","Websites written and built this year. Blog, search content and every social channel at NorthSky Supply."],
+    ["Own our brand kit","Led the IGS rebrand, still in use. Produced a 61-page brand book this year."],
+    ["Make every moment go further","Three Raise3D launches, each one a release, a page, a campaign and a trade-show introduction."],
+    ["Create materials for every audience","Technical papers for plant engineers, a weekly customer newsletter, sales sheets, leadership dashboards."],
+    ["Support communications","Press releases and press contact at IGS, Raise3D and NorthSky Supply."]
+  ],
+  before:{
+    eyebrow:"2005 to 2025",
+    title:"The work, done by hand.",
+    lede:"Content, brand, launches and press for companies that make and maintain industrial equipment.",
+    tiles:[
+      {wide:true,title:"Rebrand and website",meta:"Integrated Global Services · 2016 to 2020",tag:"Brand · Web",
+       pics:[["img/igs-2016.jpg","2016, when I arrived"],["img/igs-today.jpg","The identity today"]],
+       more:"First marketing hire. I led the rebrand and the website rebuild with an agency partner: logo, color system, photography and fleet. The identity is still in use.",
+       href:"https://integratedglobal.com/",link:"integratedglobal.com"},
+      {title:"Acquisition announcement",meta:"IGS · October 2017",tag:"Press",
+       pics:[["img/cetek.jpg"]],
+       more:"I wrote the release announcing that IGS had acquired Cetek Ceramic Technologies. It is still on the IGS site.",
+       href:"https://integratedglobal.com/en/news/integrated-global-services-acquires-cetek-ceramic-technologies/",link:"Read the release"},
+      {title:"Pro3 HS Series launch",meta:"Raise3D · June 2024",tag:"Launch · Events",
+       pics:[["img/raise3d.jpg"]],
+       more:"One of three product launches I ran into North America: web page, campaign, press and the trade-show introduction.",
+       href:"https://www.raise3d.com/news/raise3d-announces-the-launch-of-pro3-hs-series-and-a-new-hyper-core-filament-line/",link:"The announcement"},
+      {title:"Blog, search and email",meta:"NorthSky Supply · 2025 to 2026",tag:"Content · Social",
+       pics:[["img/northsky.jpg"]],
+       more:"I wrote the blog and search content, ran a weekly customer newsletter and published every social channel from one system. Email opens went from 5.27% to 21.8%.",
+       href:"https://www.northskysupply.com/",link:"northskysupply.com"}
+    ],
+    also:{title:"Also in these years",items:["<b>Technical papers and case studies</b> for plant engineers, IGS","<b>Trade shows and customer lab visits</b>, IGS and Raise3D","<b>$31M in qualified pipeline</b> on a $1M budget, IGS","<b>Reporter</b>, The Daily Cougar and local newspapers"]}
+  },
+  after:{
+    eyebrow:"2026",
+    title:"The same work, built with AI.",
+    lede:"This year I built AI agents to draft, design and build. I direct them, and a person approves every piece before it goes out.",
+    tiles:[
+      {title:"A 61-page brand book",meta:"December 2026",tag:"Brand kit",
+       pics:[["img/brandbook.jpg"]],
+       more:"Voice, logo, color, type, icons and templates for a B2B consultancy, with a 23-page HubSpot guide, so anyone there can produce work that looks right."},
+      {title:"A logo that moves",meta:"November 2026",tag:"Design",
+       pics:[["img/orb.jpg"]],
+       more:"The flat mark bends over an unseen sphere and comes back flat. Built in WebGL with AI agents, directed and reviewed by me."},
+      {title:"Product sales sheets",meta:"November 2026",tag:"Materials",
+       pics:[["img/sheet.jpg"]],
+       more:"Two-page sheets for an industrial equipment maker, taken through review rounds to approval and delivered as print PDF and images."},
+      {title:"A customer review portal",meta:"Tangible Communications · 2026",tag:"Systems",
+       pics:[["img/portal.jpg"]],
+       more:"Where customers review work, pin notes to the page and approve. One 24-page site went through 57 stakeholder notes here."},
+      {title:"Operating record for AI agents",meta:"2026",tag:"AI",
+       pics:[["img/agentic.jpg"]],
+       more:"A production multi-agent system I designed and run daily, with permissions and an approval step on every output.",
+       href:"https://bradsebastian.com/agentic",link:"Read the record"},
+      {title:"tangiblecommunications.com",meta:"2026",tag:"Web",
+       pics:[["img/tangible.jpg"]],
+       more:"Written, designed and built this year.",
+       href:"https://tangiblecommunications.com/",link:"Open the site"}
+    ]
+  },
+  close:{
+    eyebrow:"Next",
+    title:"The rest I would rather show you in person.",
+    body:"There is more behind every picture here: the technical papers, the launch plans and the full brand book. Your office is a few minutes from my front door. Pick a morning.",
+    contacts:[["713-256-1683","tel:+17132561683"],["bradsebastian98@gmail.com","mailto:bradsebastian98@gmail.com"],["linkedin.com/in/brad-sebastian","https://www.linkedin.com/in/brad-sebastian"]]
+  }
+};
+
+(function(){
+  function h(t,c,html){var e=document.createElement(t);if(c)e.className=c;if(html!=null)e.innerHTML=html;return e}
+  var deck=document.getElementById('deck'),all=[];
+  function slide(cls,label){var s=h('section','slide '+cls);s.setAttribute('aria-label',label);var w=h('div','wrap');s.appendChild(w);deck.appendChild(s);all.push(s);return w}
+
+  var w=slide('dark s1','Overview'),g=h('div','grid'),a=h('div'),b=h('div');
+  a.appendChild(h('div','eyebrow',DECK.to+'<br>'+DECK.role));
+  a.appendChild(h('h1',null,DECK.headline[0]+'<em>'+DECK.headline[1]+'</em>'));
+  a.appendChild(h('p','who',DECK.who));
+  var st=h('div','stats');DECK.stats.forEach(function(s){st.appendChild(h('div',null,'<b>'+s[0]+'</b><span>'+s[1]+'</span>'))});a.appendChild(st);
+  var cue=h('a','cue','See the work');cue.href='#s2';a.appendChild(cue);
+  var ul=h('ul','fit');DECK.fit.forEach(function(f){ul.appendChild(h('li',null,'<div><small>'+DECK.fitLabel+'</small><h3>'+f[0]+'</h3></div><p>'+f[1]+'</p>'))});b.appendChild(ul);
+  g.appendChild(a);g.appendChild(b);w.appendChild(g);
+
+  var view=document.getElementById('view');
+  function open(t){
+    view.innerHTML='';var dv=h('div','dv'),p=h('div','pics'),x=h('div','txt');
+    t.pics.forEach(function(pc){var i=new Image();i.src=pc[0];i.alt=pc[1]||t.title;p.appendChild(i)});
+    x.appendChild(h('small',null,t.tag+' · '+t.meta));x.appendChild(h('h3',null,t.title));x.appendChild(h('p',null,t.more));
+    if(t.href){var l=h('a',null,t.link);l.href=t.href;l.target='_blank';l.rel='noopener';x.appendChild(l)}
+    var c=h('button','x','Close');c.type='button';c.onclick=function(){view.close()};x.appendChild(c);
+    dv.appendChild(p);dv.appendChild(x);view.appendChild(dv);view.showModal();
+  }
+  view.addEventListener('click',function(e){if(e.target===view)view.close()});
+
+  function work(cls,id,d){
+    var w=slide(cls,d.title);w.parentNode.id=id;
+    w.appendChild(h('div','eyebrow',d.eyebrow));w.appendChild(h('h2',null,d.title));w.appendChild(h('p','lede',d.lede));
+    var grid=h('div','tiles');
+    d.tiles.forEach(function(t){
+      var bt=h('button','tile'+(t.wide?' wide':''));bt.type='button';
+      var sh=h('div','shot');
+      t.pics.forEach(function(pc){var f=h('figure'),i=new Image();i.src=pc[0];i.alt=pc[1]||t.title;i.loading='lazy';f.appendChild(i);if(pc[1])f.appendChild(h('figcaption',null,pc[1]));sh.appendChild(f)});
+      sh.appendChild(h('div','more','<span>'+t.more+'</span><em>Open</em>'));
+      bt.appendChild(sh);
+      bt.appendChild(h('div','cap','<h3>'+t.title+'</h3><span><b class="tag">'+t.tag+'</b> · '+t.meta+'</span>'));
+      bt.appendChild(h('span','mtext',t.more));
+      bt.onclick=function(){open(t)};grid.appendChild(bt);
+    });
+    if(d.also){var al=h('div','also');al.appendChild(h('h3',null,d.also.title));var u=h('ul');d.also.items.forEach(function(i){u.appendChild(h('li',null,i))});al.appendChild(u);grid.appendChild(al)}
+    w.appendChild(grid);
+  }
+  work('light','s2',DECK.before);
+  work('night','s3',DECK.after);
+
+  var c=slide('dark s4','Next');c.parentNode.id='s4';
+  c.appendChild(h('div','eyebrow',DECK.close.eyebrow));c.appendChild(h('h2',null,DECK.close.title));c.appendChild(h('p',null,DECK.close.body));
+  var cc=h('div','c');DECK.close.contacts.forEach(function(k){var l=h('a',null,k[0]);l.href=k[1];cc.appendChild(l)});c.appendChild(cc);
+
+  var dots=document.querySelector('.dots');
+  all.forEach(function(s,i){if(!s.id)s.id='s'+(i+1);s.appendChild(h('div','num',(i+1)+' / '+all.length));var d=h('a');d.href='#'+s.id;d.setAttribute('aria-label','Slide '+(i+1));dots.appendChild(d)});
+  var cur=0,ds=[].slice.call(dots.children);
+  function mark(){var y=scrollY+innerHeight/2;all.forEach(function(s,i){if(s.offsetTop<=y)cur=i});ds.forEach(function(d,i){d.setAttribute('aria-current',i===cur)})}
+  addEventListener('scroll',mark,{passive:true});mark();
+  addEventListener('keydown',function(e){if(view.open)return;var d=(e.key==='ArrowRight'||e.key==='PageDown')?1:(e.key==='ArrowLeft'||e.key==='PageUp')?-1:0;if(!d)return;var n=Math.max(0,Math.min(all.length-1,cur+d));e.preventDefault();all[n].scrollIntoView()});
+})();
+</script>
+</body>
+</html>
