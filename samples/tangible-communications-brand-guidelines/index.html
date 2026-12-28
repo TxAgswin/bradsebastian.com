@@ -1,0 +1,1155 @@
+<!DOCTYPE html>
+<title>Tangible Communications Brand Guidelines</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+<style>
+:root{
+  --lime:#9BEB58;--live:#3FBB63;--deep:#1E7F5C;--forest:#0E5040;
+  --ink:#201E1D;--paper:#F3F2F2;--t2:#615C58;--t3:#736D68;--ln:#DEDCD9;--ln2:#C8C4C0;
+  --sh-sm:0 1px 2px rgba(32,30,29,.05),0 6px 16px rgba(32,30,29,.06);
+  --sh-md:0 2px 4px rgba(32,30,29,.05),0 18px 44px rgba(32,30,29,.10);
+  --sh-lg:0 4px 10px rgba(32,30,29,.06),0 30px 70px rgba(32,30,29,.13);
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'Archivo',system-ui,sans-serif;font-size:16px;line-height:1.62;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px));padding-block:0 110px;position:relative;z-index:1}
+#bgField{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.lbl{font-weight:500;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--t3)}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--deep)}
+.eyebrow i{width:26px;height:2px;background:linear-gradient(45deg,var(--live),var(--lime));display:block}
+p{margin:0 0 14px;max-width:68ch;color:var(--t2)}
+p b,li b,td b{color:var(--ink);font-weight:600}
+code{font-family:'Archivo',system-ui,sans-serif;font-weight:600;font-size:.92em;background:#fff;border:1px solid var(--ln);padding:1px 6px;border-radius:5px;color:var(--forest);white-space:nowrap}
+.small{font-size:13px;color:var(--t3)}
+
+/* cover */
+.cover{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center;gap:10px;min-height:min(760px,100vh);padding-top:40px}
+.cover .lk{display:flex;align-items:center;gap:13px;margin-bottom:58px}
+.cover h1{font-weight:700;font-size:clamp(44px,6.4vw,84px);letter-spacing:-.042em;line-height:.98;margin:18px 0 22px;text-wrap:balance}
+.cover h1 em{font-style:normal;background:linear-gradient(45deg,var(--forest),var(--deep) 60%,var(--live));-webkit-background-clip:text;background-clip:text;color:transparent}
+.cover .sub{font-size:18px;max-width:42ch}
+.cover .meta{display:flex;gap:28px;margin-top:34px;flex-wrap:wrap}
+.cover .meta div{display:flex;flex-direction:column;gap:2px}
+.cover .meta b{font-size:15px;font-weight:600}
+.cover .stagebox{position:relative;min-width:0}
+.cover .stagebox .tcs{height:620px}
+@media(max-width:900px){.cover{grid-template-columns:1fr;min-height:0}.cover .stagebox .tcs{height:380px}}
+
+.wm{display:flex;flex-direction:column;line-height:1}
+.wm b{font-weight:700;font-size:14.5px;letter-spacing:.02em}
+.wm span{font-weight:500;font-size:9.4px;letter-spacing:.22em;color:#736D68;margin-top:4px}
+
+/* contents */
+.toc{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:2px 26px;margin:30px 0 0;padding:26px 0;border-top:3px solid var(--ink);border-bottom:1px solid var(--ln)}
+.toc a{display:flex;gap:12px;align-items:baseline;padding:7px 0;color:var(--ink);text-decoration:none;font-weight:500;font-size:14.5px}
+.toc a span{font-size:11px;letter-spacing:.14em;color:var(--deep);font-weight:600;min-width:20px}
+.toc a:hover{color:var(--deep)}
+
+/* sections */
+section.s{padding-top:88px}
+h2{font-weight:700;font-size:clamp(30px,4vw,46px);letter-spacing:-.036em;line-height:1.04;margin:0 0 10px;text-wrap:balance}
+.shead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 56px;align-items:end;margin-bottom:30px}
+.shead .num{font-size:12px;font-weight:600;letter-spacing:.16em;color:var(--deep);margin-bottom:14px;display:block}
+.shead p{margin:0}
+@media(max-width:820px){.shead{grid-template-columns:1fr}}
+h3{font-weight:600;font-size:17px;margin:40px 0 10px;letter-spacing:-.01em}
+h4{font-weight:600;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--t3);margin:0 0 12px}
+
+.tw{overflow-x:auto;margin:14px 0}
+table{width:100%;border-collapse:collapse;font-size:14px;min-width:520px}
+th{font-weight:500;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--t3);text-align:left;padding:8px 14px 8px 0;border-bottom:2px solid var(--ink)}
+td{padding:10px 14px 10px 0;border-bottom:1px solid var(--ln);vertical-align:top;color:var(--t2)}
+td:first-child{color:var(--ink);font-weight:500;white-space:nowrap}
+
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+@media(max-width:820px){.g3,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.g2,.g3{grid-template-columns:1fr}}
+
+.card{background:#fff;border-radius:14px;box-shadow:var(--sh-sm);padding:26px;min-width:0}
+.card.c{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:14px;min-height:230px}
+.cap{font-weight:600;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--t3)}
+.capn{font-size:13px;color:var(--t2);max-width:30ch;margin:0 auto}
+.dkc{background:linear-gradient(168deg,#242120,#201E1D 55%,#1A1817);color:#fff}
+.dkc .cap{color:rgba(255,255,255,.55)}.dkc .capn{color:rgba(255,255,255,.7)}
+.homec{background:radial-gradient(55% 130% at 88% 50%,#163B30,transparent 70%),linear-gradient(135deg,#201E1D,#18231F)}
+.fbc{background:linear-gradient(168deg,#11604C,#0E5040 52%,#0A3B2F);color:#fff}
+.fbc .cap{color:rgba(255,255,255,.6)}.fbc .capn{color:rgba(255,255,255,.75)}
+.replay{font:500 12px 'Archivo',sans-serif;border:1px solid var(--ln2);background:#fff;border-radius:6px;padding:6px 12px;cursor:pointer;color:var(--ink)}
+.replay:hover{border-color:var(--forest)}
+
+/* rule list */
+.rules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px;margin:18px 0;padding:0;list-style:none}
+.rules li{padding:12px 0 12px 30px;border-bottom:1px solid var(--ln);position:relative;color:var(--t2);font-size:15px}
+.rules li::before{content:"";position:absolute;left:0;top:19px;width:14px;height:8px;border-left:2.5px solid var(--live);border-bottom:2.5px solid var(--live);transform:rotate(-45deg)}
+.rules.no li::before{width:14px;height:0;border:0;border-top:2.5px solid #B4482B;transform:none;top:23px}
+@media(max-width:700px){.rules{grid-template-columns:1fr}}
+
+/* swatches */
+.sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px;margin:16px 0}
+.swc{background:#fff;border-radius:12px;overflow:hidden;box-shadow:var(--sh-sm)}
+.swc .c{height:86px}
+.swc .m{padding:12px 14px;font-size:12.5px;line-height:1.5}
+.swc .m b{display:block;font-size:14px;font-weight:600}
+.swc .m span{color:var(--t3);display:block}
+.swc.sm .c{height:52px}
+.grad{height:56px;border-radius:10px;margin:6px 0 6px}
+.bandrow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.bandrow>div{height:150px;border-radius:14px;padding:16px;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;font-size:12.5px;line-height:1.45}
+.bandrow b{font-size:14px;font-weight:600}
+@media(max-width:700px){.bandrow{grid-template-columns:1fr}}
+.pillrow{display:flex;flex-wrap:wrap;gap:12px;margin:14px 0}
+.pill{display:inline-flex;align-items:center;gap:8px;height:30px;padding:0 13px;border-radius:99px;font-size:13px;font-weight:600}
+.pill i{width:8px;height:8px;border-radius:50%}
+
+/* type */
+.spec{display:grid;grid-template-columns:200px minmax(0,1fr);gap:18px 30px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--ln)}
+.spec .k{font-size:12.5px;color:var(--t3);line-height:1.5}
+.spec .k b{display:block;color:var(--ink);font-size:13px}
+@media(max-width:700px){.spec{grid-template-columns:1fr;gap:8px}}
+.t-h1{font-weight:700;font-size:clamp(42px,6.4vw,86px);letter-spacing:-.042em;line-height:1}
+.t-h1 em{font-style:normal;background:linear-gradient(45deg,var(--forest),var(--deep));-webkit-background-clip:text;background-clip:text;color:transparent}
+.t-h2{font-weight:700;font-size:clamp(30px,4.6vw,52px);letter-spacing:-.036em;line-height:1.05}
+.t-pt{font-weight:600;font-size:clamp(32px,3.4vw,44px);line-height:1.05;font-stretch:112.5%;letter-spacing:-.02em}
+.t-ct{font-weight:600;font-size:15px}
+.t-body{font-size:17px;line-height:1.64;color:var(--t2);max-width:60ch}
+.t-num{font-weight:600;font-size:56px;letter-spacing:-.03em;color:var(--deep);line-height:1}
+.t-cop{font-weight:300;font-size:42px;transform:skewX(-7deg);display:inline-block;color:var(--forest)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;font:500 13px 'Archivo',sans-serif;padding:11px 18px;border-radius:6px;border:1px solid transparent;text-decoration:none;transition:all .2s;cursor:pointer}
+.btn-a{background:var(--forest);color:#fff}.btn-a:hover{background:var(--deep);transform:translateY(-1px)}
+.btn-b{background:#fff;color:var(--ink);border-color:var(--ln2)}.btn-b:hover{border-color:var(--forest)}
+.btn-t{background:none;color:var(--deep);padding-left:0;padding-right:0}
+.btn-g{background:linear-gradient(45deg,#3FBB63,#9BEB58);color:#0B2A1C}.btn-g:hover{box-shadow:0 6px 18px rgba(63,187,99,.28)}
+.btn-p{border-radius:99px;background:linear-gradient(45deg,#3FBB63,#9BEB58);color:#0B2A1C;font-weight:600}
+.btn-po{border-radius:99px;background:#fff;color:var(--ink);border-color:#CFC8BC;font-weight:600}
+.brow{display:flex;flex-wrap:wrap;gap:14px;align-items:center;padding:26px;border-radius:14px}
+
+/* icons */
+.igrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;margin:18px 0}
+.icell{background:#fff;border-radius:12px;padding:20px 14px 16px;text-align:center;box-shadow:var(--sh-sm)}
+.icell svg{display:inline-block}
+.iname{font-weight:600;font-size:12px;margin-top:10px}
+.isub{font-size:10.5px;color:var(--t3);margin-top:2px}
+.icell.bad{position:relative}
+.icell.bad::after{content:'';position:absolute;inset:12px;background:linear-gradient(to top right,transparent 47.5%,#C43C21 47.5%,#C43C21 52.5%,transparent 52.5%);pointer-events:none;opacity:.85}
+.row.r4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+@media(max-width:640px){.row.r4{grid-template-columns:1fr 1fr}}
+.ichip{width:48px;height:48px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(30,127,92,.10),rgba(155,235,88,.16));box-shadow:inset 0 0 0 1px rgba(30,127,92,.15)}
+.mnic{width:36px;height:36px;border-radius:9px;display:grid;place-items:center;background:#F2F8F4;box-shadow:inset 0 0 0 1px #D5E8DC}
+
+/* surfaces */
+.shrow{display:flex;gap:26px;flex-wrap:wrap;margin:18px 0}
+.shc{background:#fff;border-radius:22px;width:180px;height:118px;display:grid;place-items:center;font-weight:600;font-size:12px;color:var(--t2)}
+.lift{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.lift:hover{transform:translateY(-4px);box-shadow:var(--sh-md)}
+.ghost{font-weight:700;font-size:96px;line-height:.8;color:transparent;-webkit-text-stroke:1.5px rgba(30,127,92,.22)}
+.glassbox{background:linear-gradient(168deg,#11604C,#0E5040 52%,#0A3B2F);border-radius:16px;padding:34px;perspective:1600px;overflow:hidden}
+.glass{background:linear-gradient(140deg,rgba(255,255,255,.16),rgba(255,255,255,.04)),rgba(14,80,64,.30);border:1px solid rgba(255,255,255,.14);border-radius:16px;backdrop-filter:blur(10px) saturate(1.3);-webkit-backdrop-filter:blur(10px) saturate(1.3);padding:18px;color:#fff;transform:rotateX(9deg) rotateY(-20deg) rotateZ(1.5deg);box-shadow:0 30px 60px -20px rgba(0,0,0,.45)}
+.glass .gr{height:9px;border-radius:5px;background:rgba(255,255,255,.18);margin:9px 0}
+.glass .gr.s{width:60%}
+.pill2{display:inline-flex;height:22px;align-items:center;padding:0 10px;border-radius:99px;font-size:11px;font-weight:600;color:#1A1817}
+
+/* motion */
+.mdemo{height:200px;display:grid;place-items:center;position:relative;overflow:hidden;border-radius:12px}
+.settle .b{animation:setB 3.2s cubic-bezier(.37,0,.63,1) infinite}
+.settle .f{animation:setF 3.2s cubic-bezier(.37,0,.63,1) infinite}
+@keyframes setB{0%,100%{transform:translate(-9px,-9px);opacity:.55}40%,60%{transform:none;opacity:1}}
+@keyframes setF{0%,100%{transform:translate(9px,9px);opacity:.55}40%,60%{transform:none;opacity:1}}
+.rise{opacity:0;transform:translateY(18px)}
+.rise.in{opacity:1;transform:none;transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1)}
+.rise.d1.in{transition-delay:.08s}.rise.d2.in{transition-delay:.16s}
+#mField{width:100%;height:100%;position:absolute;inset:0}
+input[type=range]{accent-color:var(--forest);width:180px}
+@media(prefers-reduced-motion:reduce){.settle .b,.settle .f{animation:none}.rise{opacity:1;transform:none}}
+
+/* email */
+.mailbg{background:#F3F2F2;border-radius:14px;padding:30px 16px;font-family:Archivo,Arial,sans-serif}
+.mailcard{max-width:560px;margin:0 auto;background:#fff;border:1px solid #E8E6E3;border-radius:10px;padding:32px 30px}
+.mailcard .e{margin:0 0 14px;font:500 11px Archivo,Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#1E7F5C}
+.mailcard h5{margin:0 0 16px;font:700 30px/1.08 Archivo,Arial,sans-serif;letter-spacing:-.03em;color:#201E1D}
+.mailcard p{font:16px/1.6 Archivo,Arial,sans-serif;color:#615C58;margin:0 0 8px}
+.mailcard blockquote{margin:18px 0 0;padding:16px 18px;border-left:3px solid #3FBB63;background:#FAFAF9;color:#3B3836;font:16px/1.55 Archivo,Arial,sans-serif}
+.mailbtn{display:inline-block;background:#0E5040;color:#fff;text-decoration:none;font:500 14px/1.2 Archivo,Arial,sans-serif;padding:11px 18px;border-radius:6px;margin-right:8px}
+.mailbtn.o{background:#fff;color:#0E5040;border:1px solid #0E5040;padding:10px 18px}
+.mailfoot{max-width:560px;margin:0 auto;padding:22px 8px 0;font:500 10px Archivo,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#918B86}
+.cop{margin-top:26px}
+.cop .hl{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.cop .hl svg{height:30px;width:auto;flex:none}
+.cop .hl i{flex:1;height:1px;background:linear-gradient(90deg,#3FBB63,transparent)}
+.cop .t{font:600 10.5px Archivo,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#1E7F5C;margin:14px 0 6px}
+.cop ul{margin:0;padding-left:18px;color:#615C58;font-size:15px}
+.sigbox{background:#fff;border-radius:14px;padding:30px;box-shadow:var(--sh-sm);overflow-x:auto}
+
+/* sub-brands */
+.tiles{display:flex;gap:26px;flex-wrap:wrap}
+.tile{display:flex;align-items:center;gap:12px}
+.tile svg{width:44px;height:44px}
+.tile b{font-weight:700;font-size:19px;letter-spacing:-.02em}
+.faces{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.faces>div{border-radius:14px;padding:18px 10px 14px;text-align:center;background:#fff;box-shadow:var(--sh-sm)}
+.faces>div.dk{background:linear-gradient(168deg,#242120,#1A1817);color:#fff}
+.faces .tm-face{display:block;width:84px;height:84px;margin:0 auto 8px}
+.faces .tm-face svg{width:100%;height:100%}
+.faces b{font-size:12.5px;font-weight:600}
+@media(max-width:640px){.faces{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* 3D marks */
+.tcm{--s:88px;width:var(--s);height:var(--s);perspective:calc(var(--s) * 6.7);flex:none;position:relative;display:block}
+.tcm .tcm-rig{display:block;position:relative;width:100%;height:100%;transform-style:preserve-3d;transform:rotateX(12deg) rotateY(-28deg)}
+.tcm svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;transform:translateZ(calc(var(--i) * var(--s) / 104 * 1.7))}
+.tcm path{fill:none;stroke-width:24;stroke-linecap:round;stroke-linejoin:round}
+.tcm.tcm-go .tcm-rig{animation:tcmRock 2.6s cubic-bezier(.45,0,.55,1) infinite alternate}
+@keyframes tcmRock{from{transform:rotateX(12deg) rotateY(-28deg)}to{transform:rotateX(8deg) rotateY(26deg)}}
+.tcm.tcm-asm svg{animation:tcmIn .3s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--n) * 40ms)}
+@keyframes tcmIn{from{opacity:0;transform:translateZ(calc(var(--i) * var(--s) / 104 * 1.7 + var(--s) * .6))}}
+.tcm.tcm-turn .tcm-rig{animation:tcmTurn .7s cubic-bezier(.2,.8,.2,1) .15s both}
+@keyframes tcmTurn{from{transform:rotateX(0deg) rotateY(0deg)}to{transform:rotateX(12deg) rotateY(-28deg)}}
+.m2{--s:104px;--gap:1.6px;width:var(--s);height:var(--s);perspective:700px;filter:drop-shadow(0 8px 12px rgba(0,0,0,.35))}
+.m2 .r{position:relative;width:100%;height:100%;transform-style:preserve-3d;transform:rotateX(12deg) rotateY(-28deg);transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.m2:hover .r{transform:rotateX(8deg) rotateY(-20deg)}
+.m2 svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;transform:translateZ(calc(var(--i) * var(--gap)))}
+.m2 path{fill:none;stroke-width:24;stroke-linecap:round;stroke-linejoin:round}
+.prog{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
+.prog>div{display:flex;flex-direction:column;align-items:center;gap:10px}
+@media(prefers-reduced-motion:reduce){.tcm .tcm-rig,.tcm svg{animation:none!important}}
+
+/* applications */
+.shot{border-radius:12px;overflow:hidden;box-shadow:var(--sh-md);background:#fff}
+.shot img{display:block;width:100%;height:auto}
+.adrow{display:grid;grid-template-columns:1.1fr 1fr .62fr;gap:18px;align-items:end}
+@media(max-width:700px){.adrow{grid-template-columns:1fr 1fr}}
+
+/* voice */
+.dd{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:16px 0}
+.dd>div{background:#fff;border-radius:14px;padding:22px 24px;box-shadow:var(--sh-sm)}
+.dd h4.y{color:var(--deep)}.dd h4.n{color:#B4482B}
+.dd ul{margin:0;padding-left:18px;color:var(--t2);font-size:14.5px}
+.dd li{margin-bottom:9px}
+@media(max-width:700px){.dd{grid-template-columns:1fr}}
+.ex{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;border-radius:12px;overflow:hidden;margin:14px 0}
+.ex>div{background:#fff;padding:14px 18px;font-size:14.5px;color:var(--t2)}
+.ex>div.h{font-size:10.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;padding:10px 18px;background:#ECEAE8;color:var(--t3)}
+.ex>div.bad{text-decoration:line-through;text-decoration-color:rgba(180,72,43,.5);color:var(--t3)}
+
+pre{background:#fff;border-radius:12px;padding:18px 20px;overflow-x:auto;font-family:'Archivo',system-ui,sans-serif;font-size:12.5px;white-space:pre;line-height:1.6;margin:14px 0;color:var(--ink);box-shadow:var(--sh-sm)}
+footer.ft{margin-top:90px;border-top:1px solid var(--ln);padding-top:20px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-weight:500;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--t3)}
+
+.cover .tcs-rig{--S:520px}
+.sw.s7{grid-template-columns:repeat(7,minmax(0,1fr))}
+@media(max-width:900px){.sw.s7{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:480px){.sw.s7{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#icons .igrid{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media(max-width:820px){#icons .igrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:480px){#icons .igrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.icell.bad::after{inset:14px calc(50% - 34px) auto;height:64px}
+
+
+#bgField{width:100vw;height:100vh}
+.g2>*,.g3>*,.g4>*{min-width:0}
+@media(max-width:820px){.g2{grid-template-columns:minmax(0,1fr)}}
+
+
+@media(max-width:600px){.cover .tcs-rig,#stageMain .tcs-rig{--S:min(330px,86vw)}.cover .tcs,#stageMain .tcs{height:400px}}
+
+@media(max-width:600px){.cover .tcs-rig,#stageMain .tcs-rig{left:50%}}
+
+@media(max-width:600px){.stagebox{margin-top:36px}}
+
+
+</style>
+<canvas id="bgField" aria-hidden="true"></canvas>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="fBack" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1E7F5C"/><stop offset="1" stop-color="#0E5040"/></linearGradient>
+<linearGradient id="fFront" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#3FBB63"/><stop offset="1" stop-color="#9BEB58"/></linearGradient>
+</defs></svg>
+
+<div class="wrap">
+
+<header class="cover">
+  <div>
+    <div class="lk">
+      <svg viewBox="0 0 200 200" width="38" aria-hidden="true"><g fill="none" stroke-width="30" stroke-linejoin="round"><path d="M 40 150 L 40 70 A 26 26 0 0 1 66 44 L 150 44" stroke="url(#fBack)"/><path d="M 160 52 L 160 132 A 26 26 0 0 1 134 158 L 50 158" stroke="url(#fFront)"/></g></svg>
+      <div class="wm"><b>TANGIBLE</b><span>COMMUNICATIONS</span></div>
+    </div>
+    <span class="lbl eyebrow"><i></i>Tangible Communications</span>
+    <h1>Brand <em>guidelines</em></h1>
+    <p class="sub">The mark, the 3D system, colour, type, sub-brands, motion, email, Copilot and voice for Tangible Communications.</p>
+    <div class="meta">
+      <div><span class="lbl">Version</span><b>3.0</b></div>
+      <div><span class="lbl">Issued</span><b>December 2026</b></div>
+      <div><span class="lbl">Replaces</span><b>2.0, August 2026</b></div>
+    </div>
+  </div>
+  <div class="stagebox" id="stageCover"></div>
+</header>
+
+<nav class="toc" aria-label="Contents">
+  <a href="#mark"><span>01</span>The mark</a>
+  <a href="#three"><span>02</span>The 3D mark</a>
+  <a href="#stage"><span>03</span>Connections stage</a>
+  <a href="#colour"><span>04</span>Colour</a>
+  <a href="#type"><span>05</span>Typography</a>
+  <a href="#lockups"><span>06</span>Lockups and sub-brands</a>
+  <a href="#icons"><span>07</span>Iconography</a>
+  <a href="#surfaces"><span>08</span>Surfaces and components</a>
+  <a href="#motion"><span>09</span>Motion</a>
+  <a href="#email"><span>10</span>Email and signature</a>
+  <a href="#copilot"><span>11</span>Tangible Copilot</a>
+  <a href="#apps"><span>12</span>Applications</a>
+  <a href="#voice"><span>13</span>Voice and tone</a>
+  <a href="#usage"><span>14</span>Usage and misuse</a>
+  <a href="#assets"><span>15</span>Asset index</a>
+</nav>
+
+<!-- 01 -->
+<section class="s" id="mark">
+  <div class="shead"><div><span class="num">01</span><h2>The mark</h2></div>
+  <p>The Fold is one ribbon folded into an open loop. Two arms of the same form are offset so the light arm passes in front of the dark one. It reads as a cycle that keeps running and stays open to the platforms a client already operates. Every other mark in this book, flat or dimensional, is drawn from these two paths.</p></div>
+
+  <div class="g3">
+    <div class="card c"><svg viewBox="0 0 200 200" width="96" style="filter:drop-shadow(0 4px 5px rgba(11,58,46,.18))"><g fill="none" stroke-width="30" stroke-linejoin="round"><path d="M 40 150 L 40 70 A 26 26 0 0 1 66 44 L 150 44" stroke="url(#fBack)"/><path d="M 160 52 L 160 132 A 26 26 0 0 1 134 158 L 50 158" stroke="url(#fFront)"/></g></svg><span class="cap">Primary</span><span class="capn">Gradients and the specified shadow. Web, decks, video.</span></div>
+    <div class="card c"><svg viewBox="0 0 200 200" width="96"><g fill="none" stroke-width="30" stroke-linejoin="round"><path d="M 40 150 L 40 70 A 26 26 0 0 1 66 44 L 150 44" stroke="#0E5040"/><path d="M 160 52 L 160 132 A 26 26 0 0 1 134 158 L 50 158" stroke="#6FD95F"/></g></svg><span class="cap">Flat</span><span class="capn">Forest and flat lime #6FD95F. Favicon, small sizes, merchandise.</span></div>
+    <div class="card c"><svg viewBox="0 0 200 200" width="96"><g fill="none" stroke-linejoin="round"><path d="M 40 150 L 40 70 A 26 26 0 0 1 66 44 L 150 44" stroke="#201E1D" stroke-width="30"/><path d="M 160 52 L 160 132 A 26 26 0 0 1 134 158 L 50 158" stroke="#FFFFFF" stroke-width="38"/><path d="M 160 52 L 160 132 A 26 26 0 0 1 134 158 L 50 158" stroke="#201E1D" stroke-width="30"/></g></svg><span class="cap">One colour</span><span class="capn">A 4-unit knock-out line keeps the fold readable.</span></div>
+  </div>
+
+  <div class="g2" style="margin-top:22px">
+    <div>
+      <h3>Construction</h3>
+      <div class="tw"><table>
+        <tr><th>Property</th><th>Value</th></tr>
+        <tr><td>Frame</td><td>200 × 200</td></tr>
+        <tr><td>Ribbon width</td><td>30 (0.15 × frame)</td></tr>
+        <tr><td>Corner radius, centreline</td><td>26</td></tr>
+        <tr><td>Corner radius, outer and inner</td><td>41 and 11</td></tr>
+        <tr><td>Optical bounding box</td><td>150 × 144</td></tr>
+        <tr><td>Arm ends</td><td>Square cut on the 2D mark; round on the 3D layers</td></tr>
+        <tr><td>Corner joins</td><td>Round</td></tr>
+        <tr><td>Depth order</td><td>Light arm always in front</td></tr>
+      </table></div>
+    </div>
+    <div>
+      <h3>Clear space and minimum size</h3>
+      <p>Clear space is one ribbon width, 30 units, on all four sides of the optical bounding box. Nothing enters it.</p>
+      <div class="tw"><table>
+        <tr><th>Rendering</th><th>Screen</th><th>Print</th></tr>
+        <tr><td>Primary, with shadow</td><td>32 px</td><td>12 mm</td></tr>
+        <tr><td>Flat two-tone</td><td>20 px</td><td>7 mm</td></tr>
+        <tr><td>One colour</td><td>16 px</td><td>5 mm</td></tr>
+        <tr><td>3D mark</td><td>56 px</td><td>Raster only</td></tr>
+        <tr><td>Horizontal lockup</td><td>Mark 34 px</td><td>Mark 14 mm</td></tr>
+      </table></div>
+    </div>
+  </div>
+
+  <h3>Vector source</h3>
+<pre>&lt;path d="M 40 150 L 40 70 A 26 26 0 0 1 66 44 L 150 44"   stroke="[BACK]"  /&gt;   back arm, left side and top
+&lt;path d="M 160 52 L 160 132 A 26 26 0 0 1 134 158 L 50 158" stroke="[FRONT]" /&gt;   front arm, right side and bottom
+
+fBack   linear 0,0 → 1,1   #1E7F5C → #0E5040
+fFront  linear 0,1 → 1,0   #3FBB63 → #9BEB58</pre>
+  <p class="small">A page that uses the gradient mark must carry the two gradient definitions once, in a hidden SVG. Without them the strokes render blank.</p>
+</section>
+
+<!-- 02 -->
+<section class="s" id="three">
+  <div class="shead"><div><span class="num">02</span><h2>The 3D mark</h2></div>
+  <p>The dimensional mark is the same two paths, stacked. Each layer is an SVG of the Fold, pushed back in depth with CSS 3D. The sides take the deep greens and the top face takes the brand pair. It needs no 3D software and renders crisp at any size.</p></div>
+
+  <div class="g4">
+    <div class="card c"><span data-tcm="160"></span><span class="cap">Resting</span><span class="capn">16 layers at rotateX 12°, rotateY −28°. The default.</span></div>
+    <div class="card c"><span data-tcm="160" data-mode="go"></span><span class="cap">Listening</span><span class="capn">Rocks to rotateY 26° over 2.6 s. Used while the one-box listens.</span></div>
+    <div class="card c"><span id="asmSlot" style="display:block;width:160px;height:160px"></span><span class="cap">Assemble</span><span class="capn">Layers stack in 40 ms apart, once, on a first visit. <button class="replay" id="asmBtn">Replay</button></span></div>
+    <div class="card c dkc homec"><span id="m2Slot"></span><span class="cap">Portal Home</span><span class="capn">10 layers, no lime, drop shadow. Hover to turn.</span></div>
+  </div>
+
+  <h3>Construction</h3>
+  <div class="tw"><table>
+    <tr><th>Property</th><th>Resting mark</th><th>Portal Home mark</th><th>Connections stage</th></tr>
+    <tr><td>Layers</td><td>16</td><td>10</td><td>16 per arm</td></tr>
+    <tr><td>Crop and stroke</td><td>viewBox 16 16 168 168, stroke 24, round caps</td><td>Same</td><td>Full 200 frame, stroke 30, round joins</td></tr>
+    <tr><td>Layer gap</td><td>size ÷ 104 × 1.7 px</td><td>1.6 px; 2 px above 1500 wide; 1 px on phones</td><td>2.4 px (about 38 px deep); front arm at +44 px</td></tr>
+    <tr><td>Pose</td><td>rotateX 12°, rotateY −28°</td><td>Same; hover rotateX 8°, rotateY −20°</td><td>rotateX 34°, rotateY −24°, rotateZ 17°</td></tr>
+    <tr><td>Perspective</td><td>size × 6.7</td><td>700 px</td><td>1500 px, origin 50% 40%</td></tr>
+    <tr><td>Side colours</td><td>Back #0B4537, front #2E8F4E</td><td>Back #0A2E26 → #0E5040, front #1B5A38 → #2E8F4E</td><td>Back #0A3B2F → #1E7F5C, front #3C8A2A → #7CCB44</td></tr>
+    <tr><td>Top face</td><td>Back #3FBB63, front #9BEB58</td><td>Back #1E7A5A, front #3FBB63</td><td>Back #4CC870 → #1A7A4A, front #D4F79E → #8FE04E</td></tr>
+    <tr><td>Sizes</td><td>56, 88, 120, 160, 180 (phones 56, 80, 96, 120)</td><td>104; 132 above 1500 wide; 60 on phones</td><td>Rig 500 to 600 px</td></tr>
+  </table></div>
+
+  <h3>Progress fill</h3>
+  <p>In a project, the number of layers shows how far the work has come. The mark is complete when the site is live.</p>
+  <div class="card"><div class="prog" id="progRow"></div></div>
+
+  <h3>Raster 3D mark</h3>
+  <p>Email clients cannot render CSS 3D, so email and the signature use rendered PNGs of the resting mark: the standard face, and a turned face for alternating placements.</p>
+  <div class="g3">
+    <div class="card c"><img src="assets/tangible-communications-mark-3d.png" width="96" height="96" alt="3D mark, standard face"><span class="cap">mark-3d.png</span><span class="capn">96 px beside an email heading, 88 px in the signature.</span></div>
+    <div class="card c"><img src="assets/tangible-communications-mark-3d-turned.png" width="96" height="96" alt="3D mark, turned face"><span class="cap">mark-3d-turned.png</span><span class="capn">The other face, for a second placement on the same page.</span></div>
+    <div class="card c dkc"><img src="assets/tangible-communications-mark-3d.png" width="96" height="96" alt="3D mark on ink"><span class="cap">On ink</span><span class="capn">The PNG carries its own transparency and reads on ink.</span></div>
+  </div>
+
+  <ul class="rules">
+    <li>Use the resting pose everywhere a still 3D mark appears.</li>
+    <li>Keep the light arm in front in every pose.</li>
+    <li>Motion is one calm thing: a rock, an assembly or a single turn.</li>
+    <li>Respect prefers-reduced-motion; the mark then rests still.</li>
+  </ul>
+  <ul class="rules no">
+    <li>Never spin, bounce or throb the mark.</li>
+    <li>Never add lime to the Portal Home mark on its dark hero.</li>
+    <li>Never use the 3D mark below 56 px; switch to the flat mark.</li>
+    <li>Never re-render it in 3D software with new lighting or materials.</li>
+  </ul>
+</section>
+
+<!-- 03 -->
+<section class="s" id="stage">
+  <div class="shead"><div><span class="num">03</span><h2>The Connections stage</h2></div>
+  <p>The signature visual of the brand. The Fold is extruded, tilted back and turned like a product icon, with the tools a client already uses floating in front of it at their own depths. It is the lead visual for the homepage, the blog and paid ads. Use it as built; its composition is not changed per placement.</p></div>
+
+  <div id="stageMain"></div>
+
+  <div class="g2" style="margin-top:22px">
+    <div>
+      <h3>Rig</h3>
+<pre>.tcs      height 620px · perspective 1500px · origin 50% 40%
+          lime glow: radial rgba(155,235,88,.20), blur 40px
+.tcs-rig  --S 600px · left 58% · top 52%
+          rotateX(34deg + drift) rotateY(−24deg + drift) rotateZ(17deg)
+          .5s cubic-bezier(.2,.8,.2,1)
+.tcs-sh   shadow plane at translateZ(−60px), blur 18px, rgba(14,40,30,.22)</pre>
+      <h3>Tiles</h3>
+      <div class="tw"><table>
+        <tr><th>Property</th><th>Value</th></tr>
+        <tr><td>Count</td><td>13 tools, each at its own left, top and depth (60 to 300 px)</td></tr>
+        <tr><td>Shape</td><td>10.5% of the rig, radius 24%, filled with the tool's own brand colour</td></tr>
+        <tr><td>Glyph</td><td>White; ink #1A1A1A when the fill is very light</td></tr>
+        <tr><td>Gloss</td><td>150° white .42 → transparent at 46%</td></tr>
+        <tr><td>Back plate</td><td>translateZ(−9px), rgba(14,40,30,.28)</td></tr>
+        <tr><td>Live tool</td><td>Ring: 3 px white, then 3 px Live Green</td></tr>
+        <tr><td>Coming soon</td><td>saturate .55, brightness 1.04</td></tr>
+      </table></div>
+    </div>
+    <div>
+      <h3>Tools on the stage</h3>
+      <div class="tw"><table>
+        <tr><th>Tool</th><th>Left / top</th><th>Depth</th></tr>
+        <tr><td>Google Calendar</td><td>45 / 48</td><td>300</td></tr>
+        <tr><td>Google Search Console</td><td>50 / 22</td><td>240</td></tr>
+        <tr><td>WordPress</td><td>25 / 58</td><td>230</td></tr>
+        <tr><td>Shopify</td><td>64 / 60</td><td>210</td></tr>
+        <tr><td>Google Analytics</td><td>30 / 30</td><td>190</td></tr>
+        <tr><td>HubSpot</td><td>70 / 34</td><td>160</td></tr>
+        <tr><td>Stripe</td><td>40 / 72</td><td>150</td></tr>
+        <tr><td>Mailchimp</td><td>80 / 54</td><td>120</td></tr>
+        <tr><td>Claude</td><td>14 / 18</td><td>110</td></tr>
+        <tr><td>OpenAI</td><td>74 / 12</td><td>90</td></tr>
+        <tr><td>Salesforce</td><td>60 / 82</td><td>90</td></tr>
+        <tr><td>Figma</td><td>88 / 28</td><td>70</td></tr>
+        <tr><td>Google Gemini</td><td>40 / 4</td><td>60</td></tr>
+      </table></div>
+      <p class="small">Logos are Simple Icons (CC0). Each tile bobs 16 px in depth over 7 s, staggered 0.9 s. The pointer adds up to 8° of drift.</p>
+    </div>
+  </div>
+  <ul class="rules">
+    <li>Homepage hero and engine band, blog hero, ad creative and the portal's Connections page.</li>
+    <li>On light grounds keep the lime glow; on forest grounds drop it.</li>
+  </ul>
+</section>
+
+<!-- 04 -->
+<section class="s" id="colour">
+  <div class="shead"><div><span class="num">04</span><h2>Colour</h2></div>
+  <p>Four greens, an ink and a paper carry the brand. The greens describe two planes of one ribbon: the deep pair is always the back arm and the bright pair always the front. Depth greens exist only for the sides of 3D layers. Status colours are deliberately not green, so a state never reads as brand.</p></div>
+
+  <h3>Core</h3>
+  <div class="sw">
+    <div class="swc"><div class="c" style="background:#9BEB58"></div><div class="m"><b>Signal Lime</b><span>#9BEB58 · 155 235 88</span><span>C36 M0 Y75 K0</span></div></div>
+    <div class="swc"><div class="c" style="background:#3FBB63"></div><div class="m"><b>Live Green</b><span>#3FBB63 · 63 187 99</span><span>C70 M0 Y69 K3</span></div></div>
+    <div class="swc"><div class="c" style="background:#1E7F5C"></div><div class="m"><b>Deep Green</b><span>#1E7F5C · 30 127 92</span><span>C82 M20 Y65 K7</span></div></div>
+    <div class="swc"><div class="c" style="background:#0E5040"></div><div class="m"><b>Forest</b><span>#0E5040 · 14 80 64</span><span>C88 M35 Y68 K27</span></div></div>
+    <div class="swc"><div class="c" style="background:#201E1D"></div><div class="m"><b>Ink</b><span>#201E1D · 32 30 29</span><span>Type, rules, ink bands</span></div></div>
+    <div class="swc"><div class="c" style="background:#F3F2F2;box-shadow:inset 0 -1px 0 #DEDCD9"></div><div class="m"><b>Paper</b><span>#F3F2F2 · 243 242 242</span><span>Site and email ground</span></div></div>
+  </div>
+
+  <h3>Gradients</h3>
+  <div class="g3">
+    <div><div class="grad" style="background:linear-gradient(135deg,#1E7F5C,#0E5040)"></div><p class="small"><b>Back arm.</b> 135°, Deep → Forest.</p></div>
+    <div><div class="grad" style="background:linear-gradient(45deg,#3FBB63,#9BEB58)"></div><p class="small"><b>Front arm and primary CTA.</b> 45°, Live → Lime, text #0B2A1C.</p></div>
+    <div><div class="grad" style="background:linear-gradient(45deg,#0E5040,#1E7F5C)"></div><p class="small"><b>Display emphasis.</b> Forest → Deep on headline words.</p></div>
+  </div>
+
+  <h3>Depth greens</h3>
+  <p>Only for the side layers of the 3D marks and the Connections stage. Never for type, fills or UI.</p>
+  <div class="sw s7">
+    <div class="swc sm"><div class="c" style="background:#0A2E26"></div><div class="m"><b>#0A2E26</b><span>Home mark, back base</span></div></div>
+    <div class="swc sm"><div class="c" style="background:#0B4537"></div><div class="m"><b>#0B4537</b><span>Resting mark, back sides</span></div></div>
+    <div class="swc sm"><div class="c" style="background:#0A3B2F"></div><div class="m"><b>#0A3B2F</b><span>Stage back sides</span></div></div>
+    <div class="swc sm"><div class="c" style="background:#1B5A38"></div><div class="m"><b>#1B5A38</b><span>Home mark, front base</span></div></div>
+    <div class="swc sm"><div class="c" style="background:#2E8F4E"></div><div class="m"><b>#2E8F4E</b><span>Resting mark, front sides</span></div></div>
+    <div class="swc sm"><div class="c" style="background:#7CCB44"></div><div class="m"><b>#7CCB44</b><span>Stage front sides</span></div></div>
+    <div class="swc sm"><div class="c" style="background:#D4F79E"></div><div class="m"><b>#D4F79E</b><span>Stage front face highlight</span></div></div>
+  </div>
+
+  <h3>Bands</h3>
+  <p>Pages alternate light, grey and dark. Charcoal and forest bands take turns; white is reserved for cards.</p>
+  <div class="bandrow">
+    <div style="background:radial-gradient(70% 90% at 85% 10%,rgba(63,187,99,.15),transparent 60%),linear-gradient(168deg,#242120,#201E1D 55%,#1A1817)"><b>Ink band</b>168°, #242120 → #201E1D → #1A1817, Live glow ≤ 16% in one corner</div>
+    <div style="background:linear-gradient(168deg,#11604C,#0E5040 52%,#0A3B2F)"><b>Forest band</b>168°, #11604C → #0E5040 → #0A3B2F</div>
+    <div style="background:radial-gradient(120% 140% at 80% 0%,#17694F,#0E5040 45%,#08352A)"><b>Quote band</b>Radial, #17694F → #0E5040 → #08352A</div>
+  </div>
+
+  <h3>Grounds and neutrals</h3>
+  <div class="sw s7">
+    <div class="swc sm"><div class="c" style="background:#F3F2F2;box-shadow:inset 0 -1px 0 #DEDCD9"></div><div class="m"><b>Paper #F3F2F2</b><span>Website, email, documents</span></div></div>
+    <div class="swc sm"><div class="c" style="background:#F7F4EE;box-shadow:inset 0 -1px 0 #E2DDD4"></div><div class="m"><b>Warm paper #F7F4EE</b><span>Portal ground</span></div></div>
+    <div class="swc sm"><div class="c" style="background:#EFEBE3"></div><div class="m"><b>Warm panel #EFEBE3</b><span>Portal side panels, sign-in</span></div></div>
+    <div class="swc sm"><div class="c" style="background:#615C58"></div><div class="m"><b>Text 2 #615C58</b><span>Body copy</span></div></div>
+    <div class="swc sm"><div class="c" style="background:#736D68"></div><div class="m"><b>Text 3 #736D68</b><span>Labels, captions</span></div></div>
+    <div class="swc sm"><div class="c" style="background:#918B86"></div><div class="m"><b>Quiet #918B86</b><span>Email foot, Copilot wordmark</span></div></div>
+    <div class="swc sm"><div class="c" style="background:#DEDCD9"></div><div class="m"><b>Line #DEDCD9</b><span>Rules, dividers</span></div></div>
+  </div>
+
+  <h3>Status (portal)</h3>
+  <p>Each state is a pill: a dot, ink on a tint, and a word. Colour is never the only signal.</p>
+  <div class="pillrow">
+    <span class="pill" style="background:#FBF0E1;color:#8A4F0B"><i style="background:#D08A2E"></i>With you</span>
+    <span class="pill" style="background:#EAF1F9;color:#2A5F98"><i style="background:#4A86C5"></i>With Tangible Communications</span>
+    <span class="pill" style="background:#E7F4EB;color:#17663F"><i style="background:#3FBB63"></i>Done</span>
+    <span class="pill" style="background:#F0EEEC;color:#5C5753"><i style="background:#A8A29D"></i>Closed</span>
+    <span class="pill" style="background:#FBEBD2;color:#8A4E08"><i style="background:#D08A2E"></i>Due soon</span>
+    <span class="pill" style="background:#F6E1DA;color:#A6452B"><i style="background:#C65A3C"></i>Overdue</span>
+  </div>
+</section>
+
+<!-- 05 -->
+<section class="s" id="type">
+  <div class="shead"><div><span class="num">05</span><h2>Typography</h2></div>
+  <p>Archivo throughout, loaded as the variable font so titles can use its width axis. Headlines are tight and heavy; product titles are semi-expanded; body copy is regular with generous leading. Figures are tabular, and no face with a slashed zero is used anywhere.</p></div>
+
+  <div class="spec"><div class="k"><b>Display</b>700 · clamp(42, 7.2vw, 86) · −4.2% · emphasis in the Forest → Deep gradient</div><div class="t-h1">Get more <em>quote requests</em></div></div>
+  <div class="spec"><div class="k"><b>Section heading</b>700 · clamp(30, 4.6vw, 52) · −3.6%</div><div class="t-h2">Websites for industrial service companies</div></div>
+  <div class="spec"><div class="k"><b>Portal title</b>600 · clamp(32, 3.4vw, 44) · width 112.5% · −2%</div><div class="t-pt">Deliverables</div></div>
+  <div class="spec"><div class="k"><b>Card title</b>600 · 15 px · sentence case</div><div class="t-ct">Revision 5 · Home page</div></div>
+  <div class="spec"><div class="k"><b>Body</b>400 · 17 px / 1.64 · Text 2</div><div class="t-body">Every page is checked by a person before it reaches you. The portal keeps each round, file, quote and invoice in one place for your account.</div></div>
+  <div class="spec"><div class="k"><b>Eyebrow</b>500 · 11 px · +24% · uppercase · lime bar 26 × 2</div><div><span class="lbl eyebrow"><i></i>How it works</span></div></div>
+  <div class="spec"><div class="k"><b>Figures</b>600 · tabular · Deep Green</div><div class="t-num">1,280</div></div>
+  <div class="spec"><div class="k"><b>Copilot wordmark</b>300 · skewX −7° · Forest. Reserved for the Copilot lockup.</div><div><span class="t-cop">Copilot</span></div></div>
+
+  <h3>Loading</h3>
+<pre>https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&amp;display=swap
+Email fallback: Archivo, Arial, sans-serif · Signature: Arial, Helvetica, sans-serif</pre>
+</section>
+
+<!-- 06 -->
+<section class="s" id="lockups">
+  <div class="shead"><div><span class="num">06</span><h2>Lockups and sub-brands</h2></div>
+  <p>The horizontal lockup is primary. Product marks sit inside the same family: forest tiles for the portal products, a hairline Fold for Tangible Copilot, and faces built from the Fold for the agents of Team. In running copy the company is always written in full as Tangible Communications.</p></div>
+
+  <div class="g2">
+    <div class="card c" style="min-height:200px">
+      <div style="display:flex;align-items:center;gap:13px"><svg viewBox="0 0 200 200" width="52" aria-hidden="true"><g fill="none" stroke-width="30" stroke-linejoin="round"><path d="M 40 150 L 40 70 A 26 26 0 0 1 66 44 L 150 44" stroke="url(#fBack)"/><path d="M 160 52 L 160 132 A 26 26 0 0 1 134 158 L 50 158" stroke="url(#fFront)"/></g></svg><div class="wm"><b style="font-size:21px">TANGIBLE</b><span style="font-size:13.6px;margin-top:6px">COMMUNICATIONS</span></div></div>
+      <span class="cap">Horizontal, primary</span><span class="capn">TANGIBLE 700, +2%, 0.35 H. COMMUNICATIONS 500, +22%, 0.23 H, #736D68. Gap 0.35 H.</span>
+    </div>
+    <div class="card c dkc" style="min-height:200px">
+      <div style="display:flex;align-items:center;gap:13px"><svg viewBox="0 0 200 200" width="52" aria-hidden="true"><g fill="none" stroke-width="30" stroke-linejoin="round"><path d="M 40 150 L 40 70 A 26 26 0 0 1 66 44 L 150 44" stroke="url(#fBack)"/><path d="M 160 52 L 160 132 A 26 26 0 0 1 134 158 L 50 158" stroke="url(#fFront)"/></g></svg><div class="wm"><b style="font-size:21px;color:#fff">TANGIBLE</b><span style="font-size:13.6px;margin-top:6px;color:rgba(255,255,255,.6)">COMMUNICATIONS</span></div></div>
+      <span class="cap">On ink</span><span class="capn">Full-colour mark, white wordmark, COMMUNICATIONS at 60% white.</span>
+    </div>
+  </div>
+
+  <h3>Tangible Copilot</h3>
+  <p>The Copilot mark is the Fold drawn as a 7-unit hairline with one sparkle on the open top-right corner. The sparkle is three translucent planes offset by 8 units. The lockup is built to a unit u, a quarter of the frame height F: "Copilot" in Archivo 300 with a 7° skew on the frame's baseline, and TANGIBLE in 500 at a third of its size, tracked 20%, in #918B86.</p>
+  <div class="g2">
+    <div class="card c" style="min-height:200px"><div style="width:min(300px,100%)"><svg style="width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg" viewBox="-24 -68.2 555.58 308.72" role="img" aria-label="Tangible Copilot"><defs>
+<linearGradient id="g1_lg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#3FBB63"/><stop offset="1" stop-color="#9BEB58"/></linearGradient>
+<linearGradient id="g1_dg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1E7F5C"/><stop offset="1" stop-color="#0E5040"/></linearGradient>
+<radialGradient id="g1_halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#9BEB58" stop-opacity=".38"/><stop offset="1" stop-color="#9BEB58" stop-opacity="0"/></radialGradient>
+<path id="g1_sd" d="M50 0 C52 36 64 48 100 50 C64 52 52 64 50 100 C48 64 36 52 0 50 C36 48 48 36 50 0 Z"/>
+<g id="g1_glass"><use href="#g1_sd" transform="translate(-8 8)" fill="url(#g1_dg)" fill-opacity=".5" style="mix-blend-mode:multiply"/><use href="#g1_sd" fill="url(#g1_lg)" fill-opacity=".62" style="mix-blend-mode:multiply"/><use href="#g1_sd" transform="translate(8 -8)" fill="#9BEB58" fill-opacity=".5" style="mix-blend-mode:multiply"/></g>
+</defs><g fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M 40 150 L 40 70 A 26 26 0 0 1 66 44 L 150 44" stroke="url(#g1_dg)" opacity=".85"/><path d="M 160 52 L 160 132 A 26 26 0 0 1 134 158 L 50 158" stroke="url(#g1_lg)"/></g>
+<circle cx="156" cy="48" r="60.5" fill="url(#g1_halo)"/>
+<use href="#g1_glass" transform="translate(108 0) scale(.96)"/><text x="193.75" y="85.88" font-family="Archivo, system-ui, sans-serif" font-size="26.46" font-weight="500" letter-spacing=".2em" fill="#918B86">TANGIBLE</text>
+<g transform="translate(188.75 161.50) skewX(-7)"><text x="0" y="0" font-family="Archivo, system-ui, sans-serif" font-size="88.19" font-weight="300" letter-spacing="-.01em" fill="#0E5040">Copilot</text></g></svg>
+</div><span class="cap">Lockup</span></div>
+    <div class="card c dkc" style="min-height:200px"><div style="width:min(300px,100%)"><svg style="width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg" viewBox="-24 -68.2 555.58 308.72" role="img" aria-label="Tangible Copilot, for dark backgrounds"><defs>
+<linearGradient id="g2_lg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#3FBB63"/><stop offset="1" stop-color="#9BEB58"/></linearGradient>
+<linearGradient id="g2_dg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1E7F5C"/><stop offset="1" stop-color="#0E5040"/></linearGradient>
+<radialGradient id="g2_halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#9BEB58" stop-opacity=".38"/><stop offset="1" stop-color="#9BEB58" stop-opacity="0"/></radialGradient>
+<path id="g2_sd" d="M50 0 C52 36 64 48 100 50 C64 52 52 64 50 100 C48 64 36 52 0 50 C36 48 48 36 50 0 Z"/>
+<g id="g2_glass"><use href="#g2_sd" transform="translate(-8 8)" fill="#FFFFFF" fill-opacity=".22"/><use href="#g2_sd" fill="url(#g2_lg)" fill-opacity=".6"/><use href="#g2_sd" transform="translate(8 -8)" fill="#FFFFFF" fill-opacity=".42"/></g>
+</defs><g fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M 40 150 L 40 70 A 26 26 0 0 1 66 44 L 150 44" stroke="#FFFFFF" opacity=".45"/><path d="M 160 52 L 160 132 A 26 26 0 0 1 134 158 L 50 158" stroke="url(#g2_lg)"/></g>
+<circle cx="156" cy="48" r="60.5" fill="url(#g2_halo)"/>
+<use href="#g2_glass" transform="translate(108 0) scale(.96)"/><text x="193.75" y="85.88" font-family="Archivo, system-ui, sans-serif" font-size="26.46" font-weight="500" letter-spacing=".2em" fill="rgba(255,255,255,.6)">TANGIBLE</text>
+<g transform="translate(188.75 161.50) skewX(-7)"><text x="0" y="0" font-family="Archivo, system-ui, sans-serif" font-size="88.19" font-weight="300" letter-spacing="-.01em" fill="#FFFFFF">Copilot</text></g></svg>
+</div><span class="cap">Lockup on ink</span></div>
+  </div>
+  <div class="g3" style="margin-top:22px">
+    <div class="card c"><div style="width:96px"><svg style="width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg" viewBox="34.5 -9.7 193 191.72" role="img" aria-label="Tangible Copilot mark"><defs>
+<linearGradient id="g3_lg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#3FBB63"/><stop offset="1" stop-color="#9BEB58"/></linearGradient>
+<linearGradient id="g3_dg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1E7F5C"/><stop offset="1" stop-color="#0E5040"/></linearGradient>
+<radialGradient id="g3_halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#9BEB58" stop-opacity=".38"/><stop offset="1" stop-color="#9BEB58" stop-opacity="0"/></radialGradient>
+<path id="g3_sd" d="M50 0 C52 36 64 48 100 50 C64 52 52 64 50 100 C48 64 36 52 0 50 C36 48 48 36 50 0 Z"/>
+<g id="g3_glass"><use href="#g3_sd" transform="translate(-8 8)" fill="url(#g3_dg)" fill-opacity=".5" style="mix-blend-mode:multiply"/><use href="#g3_sd" fill="url(#g3_lg)" fill-opacity=".62" style="mix-blend-mode:multiply"/><use href="#g3_sd" transform="translate(8 -8)" fill="#9BEB58" fill-opacity=".5" style="mix-blend-mode:multiply"/></g>
+</defs><g fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M 40 150 L 40 70 A 26 26 0 0 1 66 44 L 150 44" stroke="url(#g3_dg)" opacity=".85"/><path d="M 160 52 L 160 132 A 26 26 0 0 1 134 158 L 50 158" stroke="url(#g3_lg)"/></g>
+<circle cx="156" cy="48" r="60.5" fill="url(#g3_halo)"/>
+<use href="#g3_glass" transform="translate(108 0) scale(.96)"/></svg>
+</div><span class="cap">Mark</span><span class="capn">Minimum F 12 px. Clear space 2u.</span></div>
+    <div class="card c dkc"><div style="width:96px"><svg style="width:100%;height:auto;display:block" xmlns="http://www.w3.org/2000/svg" viewBox="34.5 -9.7 193 191.72" role="img" aria-label="Tangible Copilot mark, for dark backgrounds"><defs>
+<linearGradient id="g4_lg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#3FBB63"/><stop offset="1" stop-color="#9BEB58"/></linearGradient>
+<linearGradient id="g4_dg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1E7F5C"/><stop offset="1" stop-color="#0E5040"/></linearGradient>
+<radialGradient id="g4_halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#9BEB58" stop-opacity=".38"/><stop offset="1" stop-color="#9BEB58" stop-opacity="0"/></radialGradient>
+<path id="g4_sd" d="M50 0 C52 36 64 48 100 50 C64 52 52 64 50 100 C48 64 36 52 0 50 C36 48 48 36 50 0 Z"/>
+<g id="g4_glass"><use href="#g4_sd" transform="translate(-8 8)" fill="#FFFFFF" fill-opacity=".22"/><use href="#g4_sd" fill="url(#g4_lg)" fill-opacity=".6"/><use href="#g4_sd" transform="translate(8 -8)" fill="#FFFFFF" fill-opacity=".42"/></g>
+</defs><g fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M 40 150 L 40 70 A 26 26 0 0 1 66 44 L 150 44" stroke="#FFFFFF" opacity=".45"/><path d="M 160 52 L 160 132 A 26 26 0 0 1 134 158 L 50 158" stroke="url(#g4_lg)"/></g>
+<circle cx="156" cy="48" r="60.5" fill="url(#g4_halo)"/>
+<use href="#g4_glass" transform="translate(108 0) scale(.96)"/></svg>
+</div><span class="cap">Mark on ink</span></div>
+    <div class="card"><h4>Copilot rules</h4><ul class="rules no" style="grid-template-columns:1fr;margin:0">
+      <li>No box, pill or button around it</li><li>No bold, no centring; it sits left with a hairline running out of it</li><li>One sparkle, never more</li></ul></div>
+  </div>
+
+  <h3>Portal products</h3>
+  <p>Studio, Copilot and Team share one tile: 32 × 32, radius 8, Deep → Forest, with a white symbol and one lime accent. The wordmark beside it is Archivo 700 at 19 px, tracked −2%.</p>
+  <div class="card"><div class="tiles">
+    <div class="tile"><svg xmlns="http://www.w3.org/2000/svg" class="pm-tile" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="g5_pt1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1E7F5C"/><stop offset="1" stop-color="#0E5040"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="url(#g5_pt1)"/><rect x="7.5" y="6" width="15" height="20" rx="2.2" fill="#FFFFFF"/><rect x="10.5" y="16.5" width="8.5" height="1.8" rx=".9" fill="#0E5040" opacity=".55"/><rect x="10.5" y="20.2" width="5.5" height="1.8" rx=".9" fill="#0E5040" opacity=".55"/><circle cx="20.5" cy="12" r="3.6" fill="#9BEB58" stroke="#0E5040" stroke-width="1.5"/></svg><b>Studio</b></div>
+    <div class="tile"><svg xmlns="http://www.w3.org/2000/svg" class="pm-tile" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="g6_pt2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1E7F5C"/><stop offset="1" stop-color="#0E5040"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="url(#g6_pt2)"/><path transform="translate(5.5 9) scale(.19)" d="M50 0 C52 36 64 48 100 50 C64 52 52 64 50 100 C48 64 36 52 0 50 C36 48 48 36 50 0 Z" fill="#FFFFFF"/><path transform="translate(19.5 4.5) scale(.085)" d="M50 0 C52 36 64 48 100 50 C64 52 52 64 50 100 C48 64 36 52 0 50 C36 48 48 36 50 0 Z" fill="#9BEB58"/></svg><b>Copilot</b></div>
+    <div class="tile"><svg xmlns="http://www.w3.org/2000/svg" class="pm-tile" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="g7_pt3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1E7F5C"/><stop offset="1" stop-color="#0E5040"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="url(#g7_pt3)"/><circle cx="12" cy="13" r="3.4" fill="#FFFFFF"/><circle cx="20.5" cy="14.5" r="2.6" fill="#9BEB58"/><path d="M5.5 24c.8-3.6 3.4-5.6 6.5-5.6s5.7 2 6.5 5.6" fill="#FFFFFF"/><path d="M17.5 24c.5-2.5 2-3.9 4-3.9 1.4 0 2.5.6 3.2 1.6" fill="#9BEB58"/></svg><b>Team</b></div>
+  </div></div>
+
+  <h3>Team faces</h3>
+  <p>Each agent in Team is a face built from the mark. The two arms are the head, with a faint plate, two eyes and a mouth inside. The job adds exactly one piece so every face is still the mark first. On ink the back arm turns white at 45% and the features go near-white.</p>
+  <div class="faces" id="faces"></div>
+</section>
+
+<!-- 07 -->
+<section class="s" id="icons">
+  <div class="shead"><div><span class="num">07</span><h2>Iconography</h2></div>
+  <p>One line system serves the site, documents and the portal. Icons are drawn on a 24-unit grid in a single 2-unit stroke with butt caps and mitre joins. Each icon is Ink with exactly one Deep Green accent element.</p></div>
+  <div class="g3">
+    <div class="card c" style="min-height:170px"><div class="ichip"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke-width="1.8" stroke-linecap="butt" stroke-linejoin="miter"><path d="M3 4 H21 V20 H3 Z M3 8 H21" stroke="#201E1D"/><path d="M6.5 12 H13" stroke="#1E7F5C"/></svg></div><span class="cap">Chip, 48 px</span><span class="capn">Radius 10, Deep 10% → Lime 16% tint, inset ring Deep 15%. Site cards.</span></div>
+    <div class="card c" style="min-height:170px"><div class="mnic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke-width="1.7" stroke-linecap="butt" stroke-linejoin="miter"><path d="M3 9 V21 H15" stroke="#0E5040"/><path d="M10 14 L21 3 M15 3 H21 V9" stroke="#3FBB63"/></svg></div><span class="cap">Menu chip, 36 px</span><span class="capn">#F2F8F4 with an inset #D5E8DC ring. Forest and Live strokes at 1.7.</span></div>
+    <div class="card c" style="min-height:170px"><svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter"><path d="M4 3 V20 H21" stroke="#201E1D"/><path d="M7 15 L11 10 L15 13 L20 6" stroke="#1E7F5C"/></svg><span class="cap">Bare</span><span class="capn">Inline accents and documents. May repeat freely.</span></div>
+  </div>
+  <h3>Library</h3>
+  <div class="igrid"><div class="icell"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><path d="M3 6 H21 L13.5 13 V18 L10.5 16 V13 Z" stroke="#201E1D"></path><path d="M7 3 V5 M12 3 V5 M17 3 V5" stroke="#1E7F5C"></path></svg><div class="iname">Lead Generation</div><div class="isub">Signal and capture</div></div>
+<div class="icell"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><path d="M14 3 L21 10 L10 15 Z" stroke="#201E1D"></path><path d="M10 15 L4 21" stroke="#1E7F5C"></path></svg><div class="iname">Creative Services</div><div class="isub">Nib and stroke</div></div>
+<div class="icell"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><path d="M3 4 H21 V20 H3 Z M3 8 H21" stroke="#201E1D"></path><path d="M6.5 12 H13" stroke="#1E7F5C"></path></svg><div class="iname">Website Services</div><div class="isub">Frame and content</div></div>
+<div class="icell"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><path d="M10 10 H4 V4 H10 Z M20 20 H14 V14 H20 Z" stroke="#201E1D"></path><path d="M14 7 H20 V14" stroke="#1E7F5C"></path></svg><div class="iname">Automation</div><div class="isub">One step triggers the next</div></div>
+<div class="icell"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><path d="M3 9 V21 H15" stroke="#201E1D"></path><path d="M10 14 L21 3 M15 3 H21 V9" stroke="#1E7F5C"></path></svg><div class="iname">Agent Deployment</div><div class="isub">Work leaving the frame</div></div>
+<div class="icell"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><path d="M8 3 H21 V16 M3 8 H16 V21 H3 Z" stroke="#201E1D"></path><path d="M6.5 12.5 H12" stroke="#1E7F5C"></path></svg><div class="iname">CRM</div><div class="isub">Records behind records</div></div>
+<div class="icell"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><path d="M4 3 V20 H21" stroke="#201E1D"></path><path d="M7 15 L11 10 L15 13 L20 6" stroke="#1E7F5C"></path></svg><div class="iname">Data &amp; Reporting</div><div class="isub">Measured result</div></div>
+<div class="icell"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="#201E1D"></circle><path d="M12 7 A5 5 0 0 0 12 17" stroke="#201E1D"></path><path d="M12 10.5 V13.5" stroke="#1E7F5C"></path></svg><div class="iname">Nurturing</div><div class="isub">Sequenced contact</div></div>
+<div class="icell"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><path d="M10 3 H4 V21 H10 M14 3 H20 V21 H14" stroke="#201E1D"></path><path d="M9 12 H15" stroke="#1E7F5C"></path></svg><div class="iname">Integration</div><div class="isub">Two platforms joined</div></div>
+<div class="icell"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><path d="M3 3 H14 V14 H3 Z" stroke="#201E1D"></path><path d="M10 10 H21 V21 H10 Z" stroke="#1E7F5C"></path></svg><div class="iname">Partners</div><div class="isub">Shared ground</div></div>
+<div class="icell"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><circle cx="10" cy="10" r="6.5" stroke="#201E1D"></circle><path d="M15 15 L21 21" stroke="#1E7F5C"></path></svg><div class="iname">Search &amp; SEO</div><div class="isub">Found on purpose</div></div>
+<div class="icell"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><path d="M3 5 H21 V19 H3 Z" stroke="#201E1D"></path><path d="M3 5 L12 13 L21 5" stroke="#1E7F5C"></path></svg><div class="iname">Contact</div><div class="isub">Direct line</div></div>
+<div class="icell"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><path d="M6 20 V12 M11 20 V7 M16 20 V15 M21 20 H3" stroke="#201E1D"></path><path d="M21 20 V4" stroke="#1E7F5C"></path></svg><div class="iname">Growth</div><div class="isub">Measured result</div></div>
+<div class="icell"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><path d="M4 4 H20 V20 H4 Z" stroke="#201E1D"></path><path d="M8 12 H16 M12 8 V16" stroke="#1E7F5C"></path></svg><div class="iname">Start a Job</div><div class="isub">Open a brief</div></div>
+<div class="icell"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><path d="M3 6 H21 M3 12 H21 M3 18 H14" stroke="#201E1D"></path><path d="M18 18 H21" stroke="#1E7F5C"></path></svg><div class="iname">Blog</div><div class="isub">Written record</div></div>
+<div class="icell"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><path d="M12 3 L21 8 V16 L12 21 L3 16 V8 Z" stroke="#201E1D"></path><path d="M12 12 L21 8 M12 12 V21" stroke="#1E7F5C"></path></svg><div class="iname">Systems</div><div class="isub">The stack itself</div></div>
+<div class="icell"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="#201E1D"></circle><path d="M12 12 L18 6" stroke="#1E7F5C"></path></svg><div class="iname">Discover</div><div class="isub">Take a bearing first</div></div>
+<div class="icell"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><path d="M3 21 L12 3 L21 21 Z" stroke="#201E1D"></path><path d="M9 15 H15" stroke="#1E7F5C"></path></svg><div class="iname">Architect</div><div class="isub">Set-square and datum</div></div>
+<div class="icell"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><path d="M3 21 H21 M6 18 V15 M18 18 V15" stroke="#201E1D"></path><path d="M12 18 V4 M8 8 L12 4 L16 8" stroke="#1E7F5C"></path></svg><div class="iname">Deploy</div><div class="isub">Lift into production</div></div>
+<div class="icell"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><path d="M21 8 H6 M9 5 L6 8 L9 11" stroke="#201E1D"></path><path d="M3 16 H18 M15 13 L18 16 L15 19" stroke="#1E7F5C"></path></svg><div class="iname">Transfer</div><div class="isub">Handed both ways</div></div>
+<div class="icell"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><path d="M3 4 H21 V16 H3 Z M6 21 H18" stroke="#201E1D"></path><path d="M12 16 V21" stroke="#1E7F5C"></path></svg><div class="iname">Train</div><div class="isub">Taught, then kept</div></div>
+<div class="icell"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><path d="M6 3 V21 H18 V3" stroke="#201E1D"></path><path d="M6 15 H18" stroke="#1E7F5C"></path></svg><div class="iname">Capacity</div><div class="isub">Headroom left</div></div>
+<div class="icell"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><path d="M3 12 V3 H21 V21" stroke="#201E1D"></path><path d="M21 21 H3 L6 18" stroke="#1E7F5C"></path></svg><div class="iname">Cycles</div><div class="isub">Around in days</div></div>
+<div class="icell"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><path d="M3 12 L9 6 H15 L21 12 L15 18 H9 Z" stroke="#201E1D"></path><path d="M10.5 10.5 H13.5 V13.5 H10.5 Z" stroke="#1E7F5C"></path></svg><div class="iname">Visibility</div><div class="isub">Nothing running unseen</div></div>
+<div class="icell"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><path d="M6 3 H18 V21 H6 Z M9 8 H15 M9 12 H15" stroke="#201E1D"></path><path d="M9 16 H15" stroke="#1E7F5C"></path></svg><div class="iname">Reporting</div><div class="isub">The written result</div></div></div>
+  <h3>Icon misuse</h3>
+  <div class="row r4"><div class="icell bad"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><path d="M3 4 H21 V20 H3 Z" fill="#1E7F5C" stroke="none"></path></svg><div class="iname">No filled shapes</div></div>
+<div class="icell bad"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><rect x="4" y="5" width="16" height="14" rx="4.5" stroke="#201E1D"></rect><path d="M4.4 9.5 H19.6" stroke="#201E1D"></path><path d="M7.5 13.5 H13" stroke="#1E7F5C"></path></svg><div class="iname">No rounded joins</div></div>
+<div class="icell bad"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><path d="M3 4 H21 V20 H3 Z M3 8 H21" stroke="#201E1D"></path></svg><div class="iname">No weight changes</div></div>
+<div class="icell bad"><svg viewBox="0 0 24 24" width="44" height="44" fill="none" stroke-width="2" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><path d="M3 4 H21 V20 H3 Z" stroke="#EC3013"></path><path d="M6.5 12 H13" stroke="#F2A63B"></path></svg><div class="iname">No other colours</div></div></div>
+</section>
+
+<!-- 08 -->
+<section class="s" id="surfaces">
+  <div class="shead"><div><span class="num">08</span><h2>Surfaces and components</h2></div>
+  <p>Depth comes from layered shadows, glass and bands, never from outlines alone. Content sections sit directly on the ground with no background boxes; white cards are for items a reader acts on.</p></div>
+
+  <h3>Buttons</h3>
+  <div class="brow card"><a class="btn btn-a" href="#surfaces">Start a project</a><a class="btn btn-b" href="#surfaces">See the work</a><a class="btn btn-t" href="#surfaces">Read the case study</a><span class="small" style="margin-left:auto">Site · 500 13 px · radius 6</span></div>
+  <div class="brow" style="background:linear-gradient(168deg,#242120,#201E1D 55%,#1A1817);margin-top:14px"><a class="btn btn-g" href="#surfaces">Get more quote requests</a><span class="small" style="margin-left:auto;color:rgba(255,255,255,.6)">On dark · Live → Lime gradient · text #0B2A1C</span></div>
+  <div class="brow" style="background:#F7F4EE;margin-top:14px"><a class="btn btn-p" href="#surfaces">Approve</a><a class="btn btn-po" href="#surfaces">Leave notes</a><span class="small" style="margin-left:auto">Portal · pill · 600</span></div>
+
+  <h3>Cards and depth</h3>
+  <div class="g3">
+    <div class="card lift"><div class="ichip" style="margin-bottom:16px"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke-width="1.8"><path d="M10 10 H4 V4 H10 Z M20 20 H14 V14 H20 Z" stroke="#201E1D"/><path d="M14 7 H20 V14" stroke="#1E7F5C"/></svg></div><b class="t-ct">Card</b><p class="small" style="margin:6px 0 0">White, radius 10 on the site and 16 in the portal. Hover lifts 4 px to shadow MD.</p></div>
+    <div class="card" style="display:flex;align-items:flex-end;gap:14px"><span class="ghost">03</span><p class="small" style="margin:0">Ghost numerals: outline only, 1.5 px Deep at 16 to 22%.</p></div>
+    <div class="glassbox"><div class="glass"><span class="pill2" style="background:#8BE3A4">Done</span> <span class="pill2" style="background:#93BDEA">Tangible Communications</span><div class="gr"></div><div class="gr s"></div><div class="gr"></div></div></div>
+  </div>
+  <div class="shrow">
+    <div class="shc" style="box-shadow:var(--sh-sm)">Shadow SM</div>
+    <div class="shc" style="box-shadow:var(--sh-md)">Shadow MD</div>
+    <div class="shc" style="box-shadow:var(--sh-lg)">Shadow LG</div>
+  </div>
+  <div class="tw"><table>
+    <tr><th>Surface</th><th>Specification</th></tr>
+    <tr><td>Shadow SM</td><td>0 1px 2px rgba(32,30,29,.05) + 0 6px 16px rgba(32,30,29,.06)</td></tr>
+    <tr><td>Shadow MD</td><td>0 2px 4px .05 + 0 18px 44px rgba(32,30,29,.10)</td></tr>
+    <tr><td>Shadow LG</td><td>0 4px 10px .06 + 0 30px 70px rgba(32,30,29,.13)</td></tr>
+    <tr><td>Glass panel</td><td>140° white .16 → .04 over rgba(14,80,64,.30), blur 10, saturate 1.3, radius 16, tilted rotateX 9°, rotateY −20°</td></tr>
+    <tr><td>Glass pills</td><td>Client #F2B868, Tangible Communications #93BDEA, done #8BE3A4</td></tr>
+    <tr><td>Mast</td><td>White at 94%, 76 px bar, forest strip 34 px above it</td></tr>
+    <tr><td>Page width</td><td>Max 1220 px, gutter clamp(20px, 5vw, 64px)</td></tr>
+  </table></div>
+  <ul class="rules no">
+    <li>No coloured bars across the top of cards or columns.</li>
+    <li>No numbered coloured squares for steps.</li>
+    <li>No boxes or cards behind content sections or cut-out photos.</li>
+    <li>No single-pixel outline as the only depth cue.</li>
+  </ul>
+</section>
+
+<!-- 09 -->
+<section class="s" id="motion">
+  <div class="shead"><div><span class="num">09</span><h2>Motion</h2></div>
+  <p>Motion is ambient, slow and easy to miss. When the brand waits or works, the mark does one calm thing. Nothing spins, chases, bounces or throbs, and every effect stops under prefers-reduced-motion.</p></div>
+
+  <div class="g3">
+    <div class="card" style="padding:0;overflow:hidden"><div class="mdemo" style="background:#F3F2F2"><canvas id="mField"></canvas></div><div style="padding:18px 22px"><span class="cap">Ambient field</span><p class="small" style="margin:6px 0 0">24 nested rounded squares from the Fold geometry, alternating Live and Deep at 1.4 to 11% alpha, turning slowly at different rates. At most two lime points travel the rings with a short trail. This page runs it behind everything.</p></div></div>
+    <div class="card" style="padding:0;overflow:hidden"><div class="mdemo"><svg class="settle" viewBox="0 0 200 200" width="96" aria-hidden="true"><g fill="none" stroke-width="30" stroke-linejoin="round"><path class="b" d="M 40 150 L 40 70 A 26 26 0 0 1 66 44 L 150 44" stroke="url(#fBack)"/><path class="f" d="M 160 52 L 160 132 A 26 26 0 0 1 134 158 L 50 158" stroke="url(#fFront)"/></g></svg></div><div style="padding:18px 22px"><span class="cap">Settle (the wait)</span><p class="small" style="margin:6px 0 0">The arms sit 9 units apart, ease together into the frame, hold, then ease apart. 3.2 s sine in-out, no scale, no travel. Appears after 200 ms.</p></div></div>
+    <div class="card" style="padding:0;overflow:hidden"><div class="mdemo" style="flex-direction:column;gap:14px;display:flex;align-items:center;justify-content:center"><svg id="closeMark" viewBox="16 16 168 168" width="88" aria-hidden="true"><g fill="none" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"><path id="cmB" d="M 40 150 L 40 70 A 26 26 0 0 1 66 44 L 150 44" stroke="url(#fBack)"/><path id="cmF" d="M 160 52 L 160 132 A 26 26 0 0 1 134 158 L 50 158" stroke="url(#fFront)"/></g></svg><label class="small" style="display:flex;gap:10px;align-items:center">Answered <input type="range" id="cmR" min="0" max="12" value="4"><span id="cmV">4 of 12</span></label></div><div style="padding:18px 22px"><span class="cap">Closing mark (Studio)</span><p class="small" style="margin:6px 0 0">The arms start 9 px apart and close as a review is answered: gap = 9 × (1 − done ÷ total).</p></div></div>
+  </div>
+  <div class="card" style="margin-top:22px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center" id="riseCard">
+    <div><span class="lbl eyebrow rise"><i></i>Reveal</span><div class="t-h2 rise d1" style="font-size:34px;margin:8px 0">Rise 18 px and fade</div><p class="small rise d2" style="margin:0">0.8 s, cubic-bezier(.2,.8,.2,1), staggered 80 ms, triggered once as the section enters the view.</p></div>
+    <button class="replay" id="riseBtn">Replay</button>
+  </div>
+  <div class="tw"><table>
+    <tr><th>Motion</th><th>Timing</th><th>Where</th></tr>
+    <tr><td>Ambient field</td><td>Continuous, rotation 0.000022 rad per ms, agents every 9 to 20 s</td><td>Site background</td></tr>
+    <tr><td>Rise reveal</td><td>0.8 s, cubic-bezier(.2,.8,.2,1), 80 ms stagger</td><td>Site and blog sections</td></tr>
+    <tr><td>Settle</td><td>3.2 s sine in-out loop, after 200 ms</td><td>Portal loading; Copilot waits add the sparkle</td></tr>
+    <tr><td>Mark rock</td><td>2.6 s cubic-bezier(.45,0,.55,1), alternate</td><td>One-box listening, account mark</td></tr>
+    <tr><td>Mark assemble</td><td>0.3 s per layer, 40 ms apart, once</td><td>First-run portal Home</td></tr>
+    <tr><td>Mark turn</td><td>0.7 s from flat to resting, once</td><td>Portal moments</td></tr>
+    <tr><td>Tile bob</td><td>7 s ease-in-out, 16 px in depth, 0.9 s stagger</td><td>Connections stage</td></tr>
+    <tr><td>Carousel progress</td><td>Live → Lime fill over 7 s per tab</td><td>Homepage portal carousel</td></tr>
+    <tr><td>Card hover</td><td>Lift 4 px, 0.35 s</td><td>Site cards</td></tr>
+  </table></div>
+</section>
+
+<!-- 10 -->
+<section class="s" id="email">
+  <div class="shead"><div><span class="num">10</span><h2>Email and signature</h2></div>
+  <p>Every email the portal sends uses one shell: a Paper ground, a 560 px white card and the same type as the site, with Arial as the fallback. The signature carries the 3D mark and the one-box question as a linked image, so the first thing a reader sees is an invitation to say what they need.</p></div>
+
+  <div class="g2">
+    <div>
+      <h3>Signature</h3>
+      <div class="sigbox"><table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;text-align:left"><tbody><tr><td style="padding:0 14px 0 0;vertical-align:middle"><a href="https://tangiblecommunications.com/" style="text-decoration:none"><img src="assets/tangible-communications-mark-3d.png" width="88" height="88" alt="Tangible Communications" style="display:block;width:88px;height:88px;border:0"></a></td><td style="vertical-align:middle"><div style="font-family:Arial,Helvetica,sans-serif;font-size:17px;line-height:20px;letter-spacing:0.2px"><b>Brad Sebastian</b></div><div style="padding-top:3px;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:16px;letter-spacing:0.8px"><b>TANGIBLE</b> COMMUNICATIONS</div><div style="padding-top:8px;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:16px"><a href="https://tangiblecommunications.com/" style="color:rgb(30,127,92);text-decoration:none"><b style="color:rgb(30,127,92)">tangiblecommunications.com</b></a></div><div style="padding-top:1px;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:16px;color:rgb(128,122,117)"><a href="tel:+17132561683" style="color:rgb(128,122,117);text-decoration:none;white-space:nowrap"><span style="color:rgb(128,122,117)">(713) 256-1683</span></a> &#8201;&middot;&#8201; <span style="white-space:nowrap">The Woodlands, Texas</span></div></td></tr><tr><td colspan="2" style="padding:12px 0 0 0"><a href="https://tangiblecommunications.com/" style="color:rgb(30,127,92);text-decoration:none;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold"><img src="assets/tangible-communications-onebox-cta.png" width="288" height="44" alt="What do you need to get done?" style="display:block;width:288px;height:44px;border:0;max-width:100%"></a></td></tr></tbody></table></div>
+      <div class="tw"><table>
+        <tr><th>Part</th><th>Specification</th></tr>
+        <tr><td>Mark</td><td>3D PNG, 88 × 88, links to the site</td></tr>
+        <tr><td>Name</td><td>Arial bold 17 / 20</td></tr>
+        <tr><td>Company</td><td><b>TANGIBLE</b> bold, COMMUNICATIONS regular, 13 px, +0.8 px</td></tr>
+        <tr><td>Web</td><td>Bold, rgb(30,127,92)</td></tr>
+        <tr><td>Phone and place</td><td>12 px, rgb(128,122,117), thin-space middle dots</td></tr>
+        <tr><td>Call to action</td><td>One-box image, 288 × 44, "What do you need to get done?"</td></tr>
+      </table></div>
+    </div>
+    <div>
+      <h3>Portal email</h3>
+      <div class="mailbg">
+        <div class="mailcard">
+          <div style="display:flex;gap:18px;align-items:flex-start;justify-content:space-between"><div><p class="e">Tangible Communications</p><h5>Ready for your review.</h5></div><img src="assets/tangible-communications-mark-3d.png" width="72" height="72" alt=""></div>
+          <p>Hi Dana,</p>
+          <p>We've posted <b style="color:#201E1D">Home page, Revision 2</b>. It has the new hero, the services grid and the quote form.</p>
+          <blockquote>The note from the person who prepared it sits here, in their own words.</blockquote>
+          <p style="margin-top:26px"><a class="mailbtn" href="#email">Approve</a><a class="mailbtn o" href="#email">View it</a></p>
+          <div class="cop">
+            <div class="hl"><svg style="height:30px;width:auto;flex:none" xmlns="http://www.w3.org/2000/svg" viewBox="34.5 -9.7 438.58 191.72" role="img" aria-label="Tangible Copilot"><defs>
+<linearGradient id="g8_lg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#3FBB63"/><stop offset="1" stop-color="#9BEB58"/></linearGradient>
+<linearGradient id="g8_dg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1E7F5C"/><stop offset="1" stop-color="#0E5040"/></linearGradient>
+<radialGradient id="g8_halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#9BEB58" stop-opacity=".38"/><stop offset="1" stop-color="#9BEB58" stop-opacity="0"/></radialGradient>
+<path id="g8_sd" d="M50 0 C52 36 64 48 100 50 C64 52 52 64 50 100 C48 64 36 52 0 50 C36 48 48 36 50 0 Z"/>
+<g id="g8_glass"><use href="#g8_sd" transform="translate(-8 8)" fill="url(#g8_dg)" fill-opacity=".5" style="mix-blend-mode:multiply"/><use href="#g8_sd" fill="url(#g8_lg)" fill-opacity=".62" style="mix-blend-mode:multiply"/><use href="#g8_sd" transform="translate(8 -8)" fill="#9BEB58" fill-opacity=".5" style="mix-blend-mode:multiply"/></g>
+</defs><g fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M 40 150 L 40 70 A 26 26 0 0 1 66 44 L 150 44" stroke="url(#g8_dg)" opacity=".85"/><path d="M 160 52 L 160 132 A 26 26 0 0 1 134 158 L 50 158" stroke="url(#g8_lg)"/></g>
+<circle cx="156" cy="48" r="60.5" fill="url(#g8_halo)"/>
+<use href="#g8_glass" transform="translate(108 0) scale(.96)"/><text x="193.75" y="85.88" font-family="Archivo, system-ui, sans-serif" font-size="26.46" font-weight="500" letter-spacing=".2em" fill="#918B86">TANGIBLE</text>
+<g transform="translate(188.75 161.50) skewX(-7)"><text x="0" y="0" font-family="Archivo, system-ui, sans-serif" font-size="88.19" font-weight="300" letter-spacing="-.01em" fill="#0E5040">Copilot</text></g></svg>
+<i></i></div>
+            <div class="t">Summary</div><p style="font-size:15px">Revision 2 is ready. Once it is approved, the build moves to the services pages.</p>
+            <div class="t">Decisions</div><ul><li>The quote form keeps four fields.</li></ul>
+            <div class="t">Needed from you</div><ul><li>Which phone number goes in the header? Default: the main office line.</li></ul>
+          </div>
+        </div>
+        <div class="mailfoot">Prepared for Northfield Fabrication · Your workspace</div>
+      </div>
+    </div>
+  </div>
+  <div class="tw"><table>
+    <tr><th>Element</th><th>Specification</th></tr>
+    <tr><td>Ground and card</td><td>#F3F2F2 · white card, max 560 px, border #E8E6E3, radius 10, padding 32 × 30</td></tr>
+    <tr><td>Eyebrow</td><td>500 11 px, +24%, Deep Green</td></tr>
+    <tr><td>Heading</td><td>700 30 / 1.08, −3%; optional 3D mark at the right</td></tr>
+    <tr><td>Body</td><td>16 / 1.6, #615C58</td></tr>
+    <tr><td>Buttons</td><td>Forest fill and Forest outline, radius 6, 500 14 px</td></tr>
+    <tr><td>Note</td><td>3 px Live border on #FAFAF9</td></tr>
+    <tr><td>Foot</td><td>500 10 px, +20%, uppercase, #918B86</td></tr>
+  </table></div>
+</section>
+
+<!-- 11 -->
+<section class="s" id="copilot">
+  <div class="shead"><div><span class="num">11</span><h2>Tangible Copilot</h2></div>
+  <p>Tangible Copilot is the structured section at the foot of a note or a mailbox reply. The person's own words stay on top. Under them, a hairline rule runs out of the lockup, then three labelled parts. The lockup is the whole disclosure; nothing else says who or what wrote it.</p></div>
+  <div class="g3">
+    <div class="card"><h4>Summary</h4><p class="small" style="margin:0">One or two sentences on what this message settles or changes, and what Tangible Communications does next.</p></div>
+    <div class="card"><h4>Decisions</h4><p class="small" style="margin:0">Plain statements of what is now settled. Only when this message settled something.</p></div>
+    <div class="card"><h4>Needed from you</h4><p class="small" style="margin:0">At most three questions, each with what Tangible Communications does by default if there is no answer.</p></div>
+  </div>
+  <ul class="rules">
+    <li>Covers this exchange only, never the whole project.</li>
+    <li>States facts in the voice of Tangible Communications speaking to the client.</li>
+    <li>Sits under the person's words and above the signature.</li>
+    <li>Copilot adds the section; it never writes the email itself.</li>
+  </ul>
+  <ul class="rules no">
+    <li>No "you said", "you shared" or recaps of the client's words.</li>
+    <li>No "reviewed by", "generated" or attribution lines.</li>
+    <li>Never on documents a client forwards to their own customers.</li>
+    <li>No more than three needs.</li>
+  </ul>
+</section>
+
+<!-- 12 -->
+<section class="s" id="apps">
+  <div class="shead"><div><span class="num">12</span><h2>Applications</h2></div>
+  <p>The system in use: the paid ad cut built on the Connections stage, the Field notes blog, the portal, and the video and social kit.</p></div>
+
+  <h3>Paid social: Ad cut 1</h3>
+  <div class="adrow">
+    <div class="shot"><img src="assets/still-1x1-5s.jpg" alt="Ad cut 1, square, quote request travelling to HubSpot" loading="lazy"></div>
+    <div class="shot"><img src="assets/still-4x5-5s.jpg" alt="Ad cut 1, 4 by 5" loading="lazy"></div>
+    <div class="shot"><img src="assets/still-9x16-8.5s.jpg" alt="Ad cut 1, 9 by 16 end card" loading="lazy"></div>
+  </div>
+  <div class="tw"><table>
+    <tr><th>Time</th><th>What happens</th></tr>
+    <tr><td>0 to 1.4 s</td><td>The mark extrudes from flat on a forest ground with an 18 px dot grid at 7%</td></tr>
+    <tr><td>1.3 to 3.2 s</td><td>Tiles arrive; four logos land 0.42 s apart: WordPress, Google Analytics, Salesforce, HubSpot</td></tr>
+    <tr><td>4.0 to 6.2 s</td><td>A quote request card arcs from WordPress to HubSpot, which takes a 22 px lime ring</td></tr>
+    <tr><td>6.3 to 9 s</td><td>The stage scales to 0.78 and the end card arrives: lockup, headline, gradient button, address</td></tr>
+  </table></div>
+  <p class="small">Formats 1080 × 1080, 1080 × 1350 and 1080 × 1920. 9 s, 30 fps. Headline 700 84 px, −4.5%, emphasis in lime: "Get more quote requests from your website."</p>
+
+  <div class="g2" style="margin-top:26px">
+    <div>
+      <h3>Field notes blog</h3>
+      <div class="shot"><img src="assets/cover.jpg" alt="Blog post cover" loading="lazy"></div>
+      <p class="small" style="margin-top:12px">Reading column 680 px, body 19 / 1.72, opening paragraph 22 px. Section headings carry a 36 × 3 lime bar. Pull quotes 600 in Forest, centred. Quote band on the quote-band gradient with a 58 px lime quote glyph. The Connections stage sits in the hero.</p>
+    </div>
+    <div>
+      <h3>Client portal</h3>
+      <div class="shot"><img src="assets/portal-home.png" alt="Client portal Home" loading="lazy"></div>
+      <p class="small" style="margin-top:12px">Warm paper ground, ink top bar, white rail card for the active page, radius 16 cards, pill buttons, semi-expanded titles and the non-green status pills.</p>
+    </div>
+  </div>
+
+  <h3>Video and social</h3>
+  <div class="shot"><img src="assets/brand-banner-dark-2560x1440.jpg" alt="Brand banner on ink" loading="lazy"></div>
+  <div class="tw"><table>
+    <tr><th>Rule</th><th>Specification</th></tr>
+    <tr><td>Grounds</td><td>Ink #242120 → #1A1817, or light #F6F5F4</td></tr>
+    <tr><td>Type</td><td>Archivo 700 for statements, 400 for support, 300 for large quiet lines on ink</td></tr>
+    <tr><td>Background</td><td>The ring field as a 12 s loop, 10 to 45% on ink, 2 to 10% on light</td></tr>
+    <tr><td>Transitions</td><td>Wipe from the right between grounds; words rise 60 to 80 ms apart; scenes 4 to 7 s</td></tr>
+    <tr><td>Kit</td><td>4 s intro bumper, 7 s outro, ring loops, lockups, product tiles, portal clips at 1440 × 900</td></tr>
+    <tr><td>Banned</td><td>Spinning, bouncing, pulsing, particles</td></tr>
+  </table></div>
+</section>
+
+<!-- 13 -->
+<section class="s" id="voice">
+  <div class="shead"><div><span class="num">13</span><h2>Voice and tone</h2></div>
+  <p>Copy should read like an industrial company wrote it. Say the fact and stop. Lead industrial buyers with outcomes they recognise: more quote requests, meetings, calls and opportunities beyond trade shows and word of mouth. Technical terms come later, if at all.</p></div>
+  <div class="dd">
+    <div><h4 class="y">Always</h4><ul>
+      <li><b>Plain headings.</b> Nouns or plain statements: "Project results", "Rental systems", "Site preparation".</li>
+      <li><b>Outcomes first.</b> Quotes, meetings, calls and opportunities before CRM, integrations or AI.</li>
+      <li><b>The full name.</b> Tangible Communications, every time a person reads it.</li>
+      <li><b>The system and the check.</b> Describe automation directed by a person who reads every message and checks every piece.</li>
+      <li><b>Product pages name the place.</b> "Deliverables", "Revision 5". Status goes in a pill or a meta line.</li>
+      <li><b>Sourced numbers only.</b> No figure appears in public until it is confirmed.</li>
+    </ul></div>
+    <div><h4 class="n">Never</h4><ul>
+      <li><b>No antithesis.</b> No "X, not Y" headlines or two-beat fragments.</li>
+      <li><b>No dash asides.</b> Write the clause as its own sentence.</li>
+      <li><b>No rhetorical questions</b> as headings, and no triads for rhythm.</li>
+      <li><b>No headcount.</b> No "team of experts", no first names, no "small senior team".</li>
+      <li><b>No engine names</b> in client-facing tools, and no attribution of who or what made a change.</li>
+      <li><b>No failure framing.</b> The client's systems are ready for the next layer, never broken.</li>
+    </ul></div>
+  </div>
+  <div class="ex">
+    <div class="h">Write</div><div class="h">Instead of</div>
+    <div>Get more quote requests from your website.</div><div class="bad">Evidence, not adjectives.</div>
+    <div>Rental systems</div><div class="bad">Not sure it fits?</div>
+    <div>A person checks every page before it reaches you.</div><div class="bad">Our small senior team handles everything.</div>
+    <div>What changed</div><div class="bad">What Copilot changed</div>
+  </div>
+</section>
+
+<!-- 14 -->
+<section class="s" id="usage">
+  <div class="shead"><div><span class="num">14</span><h2>Usage and misuse</h2></div>
+  <p>The details that appear on every surface, and the treatments the mark never receives.</p></div>
+  <div class="g2">
+    <div class="tw"><table>
+      <tr><th>Item</th><th>Standard</th></tr>
+      <tr><td>Company name</td><td>Tangible Communications, never shortened in copy</td></tr>
+      <tr><td>Product marks</td><td>Tangible Studio, Tangible Copilot, Team</td></tr>
+      <tr><td>Location</td><td>The Woodlands, Texas</td></tr>
+      <tr><td>Email</td><td>engage@tangiblecommunications.com</td></tr>
+      <tr><td>Telephone</td><td>(713) 256-1683</td></tr>
+      <tr><td>Copyright</td><td>© 2020 to the current year, Tangible Communications. All rights reserved.</td></tr>
+      <tr><td>Favicon</td><td>Flat two-tone Fold as an inline SVG</td></tr>
+      <tr><td>Legal</td><td>Privacy Policy linked in every footer</td></tr>
+    </table></div>
+    <div class="tw"><table>
+      <tr><th>Never</th><th>Detail</th></tr>
+      <tr><td>Rotate the 2D mark</td><td>It sits square; 3D poses are the only angled forms</td></tr>
+      <tr><td>Stretch</td><td>Scale proportionally only</td></tr>
+      <tr><td>Flip the depth</td><td>The light arm is always in front</td></tr>
+      <tr><td>Recolour</td><td>Only the approved renderings and depth greens</td></tr>
+      <tr><td>Add effects</td><td>No outlines, bevels, glows or textures beyond the specified shadow</td></tr>
+      <tr><td>Fill the counter</td><td>The open centre stays empty, except a Team face or an account tile</td></tr>
+      <tr><td>Box it</td><td>No container behind the mark on a page</td></tr>
+    </table></div>
+  </div>
+</section>
+
+<!-- 15 -->
+<section class="s" id="assets">
+  <div class="shead"><div><span class="num">15</span><h2>Asset index</h2></div>
+  <p>Where each part of the system lives. Build from these sources rather than redrawing.</p></div>
+  <div class="tw"><table>
+    <tr><th>Asset</th><th>Source</th><th>Use</th></tr>
+    <tr><td>Gradient mark and lockup</td><td>Site header and footer, gradient defs fBack and fFront</td><td>Web, documents</td></tr>
+    <tr><td>Resting 3D mark</td><td>clients/v3-mark.js, v3-mark.css (TCMark.html)</td><td>Portal, one-box hero</td></tr>
+    <tr><td>Portal Home mark</td><td>clients/v3-home.js, v3-home2.css</td><td>Portal Home hero</td></tr>
+    <tr><td>Connections stage</td><td>clients/connect-stage.js (TC_STAGE), self-contained</td><td>Homepage, blog, ads, Connections page</td></tr>
+    <tr><td>3D mark PNGs</td><td>clients/brand/tangible-communications-mark-3d.png, mark-3d-turned.png</td><td>Email, signature</td></tr>
+    <tr><td>One-box CTA image</td><td>clients/brand/tangible-communications-onebox-cta.png</td><td>Signature</td></tr>
+    <tr><td>Signature</td><td>clients/signatures.js</td><td>All tangiblecommunications.com mailboxes</td></tr>
+    <tr><td>Copilot lockup and mark</td><td>clients/brand/tangible-copilot-*.svg and PNGs; clients/copilot-guidelines.html</td><td>Notes, email, portal</td></tr>
+    <tr><td>Product tiles</td><td>video/pictory-kit/logos/tile-studio, tile-copilot, tile-team (SVG, 512 PNG)</td><td>Site footer, decks, video</td></tr>
+    <tr><td>Team faces</td><td>window.Faces.face(spec, options) on the homepage</td><td>Team agents</td></tr>
+    <tr><td>Email shell</td><td>netlify/functions/notify.js</td><td>Every portal email</td></tr>
+    <tr><td>Ad cut 1</td><td>comps/ad-landing/ad (record.js renders 1x1, 4x5, 9x16)</td><td>Paid social</td></tr>
+    <tr><td>Video kit</td><td>video/pictory-kit; video/docs/tangible-video-brand-guide.md</td><td>Video, social covers</td></tr>
+    <tr><td>Stripe branding</td><td>Tangible Stripe branding: icon 512, logo 940 × 300</td><td>Invoices, checkout</td></tr>
+  </table></div>
+</section>
+
+<footer class="ft"><span>Tangible Communications · Brand guidelines</span><span>Version 3.0 · December 2026</span></footer>
+</div>
+
+<script>
+/* The Connections stage (7 Nov 2026): the Tangible Communications mark built as two extruded brackets, tilted back and
+   turned like a product icon (the Angled look Brad approved), with the tools a workspace can connect floating in front of it at their own
+   depths. Shared by the portal's Connections page (clients/connections.js) and the home page.
+   TC_STAGE.html({ live: { key: true } })  -> markup; ringed tiles are the tools that work today
+   TC_STAGE.catalog({ skip: [keys] })       -> the tool list by group, each Coming soon unless listed in live
+   TC_STAGE.bind(root)                      -> the small pointer drift
+   Logos: Simple Icons (CC0, simple-icons@13.21.0). */
+(function () {
+  var LG = {"claude":["Claude","#D97757","m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"],"openai":["ChatGPT","#0F0F0F","M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"],"googlegemini":["Gemini","#8E75B2","M11.04 19.32Q12 21.51 12 24q0-2.49.93-4.68.96-2.19 2.58-3.81t3.81-2.55Q21.51 12 24 12q-2.49 0-4.68-.93a12.3 12.3 0 0 1-3.81-2.58 12.3 12.3 0 0 1-2.58-3.81Q12 2.49 12 0q0 2.49-.96 4.68-.93 2.19-2.55 3.81a12.3 12.3 0 0 1-3.81 2.58Q2.49 12 0 12q2.49 0 4.68.96 2.19.93 3.81 2.55t2.55 3.81"],"perplexity":["Perplexity","#1FB8CD","M22.3977 7.0896h-2.3106V.0676l-7.5094 6.3542V.1577h-1.1554v6.1966L4.4904 0v7.0896H1.6023v10.3976h2.8882V24l6.932-6.3591v6.2005h1.1554v-6.0469l6.9318 6.1807v-6.4879h2.8882V7.0896zm-3.4657-4.531v4.531h-5.355l5.355-4.531zm-13.2862.0676 4.8691 4.4634H5.6458V2.6262zM2.7576 16.332V8.245h7.8476l-6.1149 6.1147v1.9723H2.7576zm2.8882 5.0404v-3.8852h.0001v-2.6488l5.7763-5.7764v7.0111l-5.7764 5.2993zm12.7086.0248-5.7766-5.1509V9.0618l5.7766 5.7766v6.5588zm2.8882-5.0652h-1.733v-1.9723L13.3948 8.245h7.8478v8.087z"],"hubspot":["HubSpot","#FF7A59","M18.164 7.93V5.084a2.198 2.198 0 001.267-1.978v-.067A2.2 2.2 0 0017.238.845h-.067a2.2 2.2 0 00-2.193 2.193v.067a2.196 2.196 0 001.252 1.973l.013.006v2.852a6.22 6.22 0 00-2.969 1.31l.012-.01-7.828-6.095A2.497 2.497 0 104.3 4.656l-.012.006 7.697 5.991a6.176 6.176 0 00-1.038 3.446c0 1.343.425 2.588 1.147 3.607l-.013-.02-2.342 2.343a1.968 1.968 0 00-.58-.095h-.002a2.033 2.033 0 102.033 2.033 1.978 1.978 0 00-.1-.595l.005.014 2.317-2.317a6.247 6.247 0 104.782-11.134l-.036-.005zm-.964 9.378a3.206 3.206 0 113.215-3.207v.002a3.206 3.206 0 01-3.207 3.207z"],"salesforce":["Salesforce","#00A1E0","M10.006 5.415a4.195 4.195 0 013.045-1.306c1.56 0 2.954.9 3.69 2.205.63-.3 1.35-.45 2.1-.45 2.85 0 5.159 2.34 5.159 5.22s-2.31 5.22-5.176 5.22c-.345 0-.69-.044-1.02-.104a3.75 3.75 0 01-3.3 1.95c-.6 0-1.155-.15-1.65-.375A4.314 4.314 0 018.88 20.4a4.302 4.302 0 01-4.05-2.82c-.27.062-.54.076-.825.076-2.204 0-4.005-1.8-4.005-4.05 0-1.5.811-2.805 2.01-3.51-.255-.57-.39-1.2-.39-1.846 0-2.58 2.1-4.65 4.65-4.65 1.53 0 2.85.705 3.72 1.8"],"zoho":["Zoho","#E42527","M8.66 6.897a1.299 1.299 0 0 0-1.205.765l-.642 1.44-.062-.385A1.291 1.291 0 0 0 5.27 7.648l-4.185.678A1.291 1.291 0 0 0 .016 9.807l.678 4.18a1.293 1.293 0 0 0 1.27 1.087c.074 0 .143-.01.216-.017l4.18-.678c.436-.07.784-.351.96-.723l2.933 1.307a1.304 1.304 0 0 0 .988.026c.321-.12.575-.365.716-.678l.28-.629.038.276a1.297 1.297 0 0 0 1.455 1.103l3.712-.501a1.29 1.29 0 0 0 1.03.514h4.236c.713 0 1.29-.58 1.291-1.291V9.545c0-.712-.58-1.291-1.291-1.291h-4.236c-.079 0-.155.008-.23.022a1.309 1.309 0 0 0-.275-.288c-.275-.21-.614-.3-.958-.253l-4.197.571c-.155.021-.3.07-.432.14L9.159 7.01a1.27 1.27 0 0 0-.499-.113zm-.025.705c.077 0 .159.013.24.052l2.971 1.324c-.128.238-.18.508-.142.782l.357 2.596h.002l-.745 1.672a.59.59 0 0 1-.777.296l-3.107-1.385-.004-.041-.41-2.526L8.1 7.95a.589.589 0 0 1 .536-.348zm-3.159.733c.125 0 .245.039.343.112.13.09.21.227.237.382l.234 1.446-.56 1.259a1.27 1.27 0 0 0-.026.987c.12.322.364.575.678.717l.295.131a.585.585 0 0 1-.428.314l-4.185.678a.59.59 0 0 1-.674-.485l-.678-4.18a.588.588 0 0 1 .485-.674l4.185-.678c.03-.004.064-.01.094-.01zm11.705.09a.59.59 0 0 1 .415.173 1.287 1.287 0 0 0-.416.947v4.237c0 .033.003.065.005.097l-3.55.482a.586.586 0 0 1-.66-.502l-.191-1.403.899-2.017a1.29 1.29 0 0 0-.333-1.5l3.754-.51c.026-.004.051-.004.077-.004zm1.3.532h4.227c.326 0 .588.266.588.588v4.237a.589.589 0 0 1-.588.588h-4.237a.564.564 0 0 1-.12-.013c.47-.246.758-.765.684-1.318zm-5.988.309.254.113c.296.133.43.48.296.777l-.432.97-.207-1.465a.58.58 0 0 1 .09-.395zm5.39.538.453 3.325a.583.583 0 0 1-.453.65zM6.496 11.545l.17 1.052a.588.588 0 0 1-.293-.776zm3.985 4.344a.588.588 0 0 0-.612.603c0 .358.244.61.601.61a.582.582 0 0 0 .607-.608c0-.35-.242-.605-.596-.605zm5.545 0a.588.588 0 0 0-.612.603c0 .358.245.61.602.61a.582.582 0 0 0 .606-.608c0-.35-.24-.605-.596-.605zm-8.537.018a.047.047 0 0 0-.048.047v.085c0 .026.021.047.048.047h.52l-.623.9a.052.052 0 0 0-.009.027v.027c0 .026.021.047.048.047h.815a.047.047 0 0 0 .047-.047v-.085a.047.047 0 0 0-.047-.047h-.55l.606-.9a.05.05 0 0 0 .008-.026v-.028a.047.047 0 0 0-.047-.047zm5.303 0a.047.047 0 0 0-.047.047v1.086c0 .026.02.047.047.047h.135a.047.047 0 0 0 .047-.047v-.454h.545v.454c0 .026.02.047.047.047h.134a.047.047 0 0 0 .047-.047v-1.086a.047.047 0 0 0-.047-.047h-.134a.047.047 0 0 0-.047.047v.453h-.545v-.453a.047.047 0 0 0-.047-.047zm-2.324.164c.25 0 .372.194.372.425 0 .219-.109.425-.358.426-.242 0-.375-.197-.375-.419 0-.235.108-.432.36-.432zm5.545 0c.25 0 .372.194.372.425 0 .219-.108.425-.358.426-.242 0-.374-.197-.374-.419 0-.235.108-.432.36-.432z"],"mailchimp":["Mailchimp","#FFE01B","M11.267 0C6.791-.015-1.82 10.246 1.397 12.964l.79.669a3.88 3.88 0 0 0-.22 1.792c.084.84.518 1.644 1.22 2.266.666.59 1.542.964 2.392.964 1.406 3.24 4.62 5.228 8.386 5.34 4.04.12 7.433-1.776 8.854-5.182.093-.24.488-1.316.488-2.267 0-.956-.54-1.352-.885-1.352-.01-.037-.078-.286-.172-.586-.093-.3-.19-.51-.19-.51.375-.563.382-1.065.332-1.35-.053-.353-.2-.653-.496-.964-.296-.311-.902-.63-1.753-.868l-.446-.124c-.002-.019-.024-1.053-.043-1.497-.014-.32-.042-.822-.197-1.315-.186-.668-.508-1.253-.911-1.627 1.112-1.152 1.806-2.422 1.804-3.511-.003-2.095-2.576-2.729-5.746-1.416l-.672.285A678.22 678.22 0 0 0 12.7.504C12.304.159 11.817.002 11.267 0zm.073.873c.166 0 .322.019.465.058.297.084 1.28 1.224 1.28 1.224s-1.826 1.013-3.52 2.426c-2.28 1.757-4.005 4.311-5.037 7.082-.811.158-1.526.618-1.963 1.253-.261-.218-.748-.64-.834-.804-.698-1.326.761-3.902 1.781-5.357C5.834 3.44 9.37.867 11.34.873zm3.286 3.273c.04-.002.06.05.028.074-.143.11-.299.26-.413.414a.04.04 0 0 0 .031.064c.659.004 1.587.235 2.192.574.041.023.012.103-.034.092-.915-.21-2.414-.369-3.97.01-1.39.34-2.45.863-3.224 1.426-.04.028-.086-.023-.055-.06.896-1.035 1.999-1.935 2.987-2.44.034-.018.07.019.052.052-.079.143-.23.447-.278.678-.007.035.032.063.062.042.615-.42 1.684-.868 2.622-.926zm3.023 3.205l.056.001a.896.896 0 0 1 .456.146c.534.355.61 1.216.638 1.845.015.36.059 1.229.074 1.478.034.571.184.651.487.751.17.057.33.098.563.164.706.198 1.125.4 1.39.658.157.162.23.333.253.497.083.608-.472 1.36-1.942 2.041-1.607.746-3.557.935-4.904.785l-.471-.053c-1.078-.145-1.693 1.247-1.046 2.201.417.615 1.552 1.015 2.688 1.015 2.604 0 4.605-1.111 5.35-2.072a.987.987 0 0 0 .06-.085c.036-.055.006-.085-.04-.054-.608.416-3.31 2.069-6.2 1.571 0 0-.351-.057-.672-.182-.255-.1-.788-.344-.853-.891 2.333.72 3.801.039 3.801.039a.072.072 0 0 0 .042-.072.067.067 0 0 0-.074-.06s-1.911.283-3.718-.378c.197-.64.72-.408 1.51-.345a11.045 11.045 0 0 0 3.647-.394c.818-.234 1.892-.697 2.727-1.356.281.618.38 1.299.38 1.299s.219-.04.4.073c.173.106.299.326.213.895-.176 1.063-.628 1.926-1.387 2.72a5.714 5.714 0 0 1-1.666 1.244c-.34.18-.704.334-1.087.46-2.863.935-5.794-.093-6.739-2.3a3.545 3.545 0 0 1-.189-.522c-.403-1.455-.06-3.2 1.008-4.299.065-.07.132-.153.132-.256 0-.087-.055-.179-.102-.243-.374-.543-1.669-1.466-1.409-3.254.187-1.284 1.31-2.189 2.357-2.135.089.004.177.01.266.015.453.027.85.085 1.223.1.625.028 1.187-.063 1.853-.618.225-.187.405-.35.71-.401.028-.005.092-.028.215-.028zm.022 2.18a.42.42 0 0 0-.06.005c-.335.054-.347.468-.228 1.04.068.32.187.595.32.765.175-.02.343-.022.498 0 .089-.205.104-.557.024-.942-.112-.535-.261-.872-.554-.868zm-3.66 1.546a1.724 1.724 0 0 0-1.016.326c-.16.117-.311.28-.29.378.008.032.031.056.088.063.131.015.592-.217 1.122-.25.374-.023.684.094.923.2.239.104.386.173.443.113.037-.038.026-.11-.031-.204-.118-.192-.36-.387-.618-.497a1.601 1.601 0 0 0-.621-.129zm4.082.81c-.171-.003-.313.186-.317.42-.004.236.131.43.303.432.172.003.314-.185.318-.42.004-.236-.132-.429-.304-.432zm-3.58.172c-.05 0-.102.002-.155.008-.311.05-.483.152-.593.247-.094.082-.152.173-.152.237a.075.075 0 0 0 .075.076c.07 0 .228-.063.228-.063a1.98 1.98 0 0 1 1.001-.104c.157.018.23.027.265-.026.01-.016.022-.049-.01-.1-.063-.103-.311-.269-.66-.275zm2.26.4c-.127 0-.235.051-.283.148-.075.154.035.363.246.466.21.104.443.063.52-.09.075-.155-.035-.364-.246-.467a.542.542 0 0 0-.237-.058zm-11.635.024c.048 0 .098 0 .149.003.73.04 1.806.6 2.052 2.19.217 1.41-.128 2.843-1.449 3.069-.123.02-.248.029-.374.026-1.22-.033-2.539-1.132-2.67-2.435-.145-1.44.591-2.548 1.894-2.811.117-.024.252-.04.398-.042zm-.07.927a1.144 1.144 0 0 0-.847.364c-.38.418-.439.988-.366 1.19.027.073.07.094.1.098.064.008.16-.039.22-.2a1.2 1.2 0 0 0 .017-.052 1.58 1.58 0 0 1 .157-.37.689.689 0 0 1 .955-.199c.266.174.369.5.255.81-.058.161-.154.469-.133.721.043.511.357.717.64.738.274.01.466-.143.515-.256.029-.067.005-.107-.011-.125-.043-.053-.113-.037-.18-.021a.638.638 0 0 1-.16.022.347.347 0 0 1-.294-.148c-.078-.12-.073-.3.013-.504.011-.028.025-.058.04-.092.138-.308.368-.825.11-1.317-.195-.37-.513-.602-.894-.65a1.135 1.135 0 0 0-.138-.01z"],"wordpress":["WordPress","#21759B","M21.469 6.825c.84 1.537 1.318 3.3 1.318 5.175 0 3.979-2.156 7.456-5.363 9.325l3.295-9.527c.615-1.54.82-2.771.82-3.864 0-.405-.026-.78-.07-1.11m-7.981.105c.647-.03 1.232-.105 1.232-.105.582-.075.514-.93-.067-.899 0 0-1.755.135-2.88.135-1.064 0-2.85-.15-2.85-.15-.585-.03-.661.855-.075.885 0 0 .54.061 1.125.09l1.68 4.605-2.37 7.08L5.354 6.9c.649-.03 1.234-.1 1.234-.1.585-.075.516-.93-.065-.896 0 0-1.746.138-2.874.138-.2 0-.438-.008-.69-.015C4.911 3.15 8.235 1.215 12 1.215c2.809 0 5.365 1.072 7.286 2.833-.046-.003-.091-.009-.141-.009-1.06 0-1.812.923-1.812 1.914 0 .89.513 1.643 1.06 2.531.411.72.89 1.643.89 2.977 0 .915-.354 1.994-.821 3.479l-1.075 3.585-3.9-11.61.001.014zM12 22.784c-1.059 0-2.081-.153-3.048-.437l3.237-9.406 3.315 9.087c.024.053.05.101.078.149-1.12.393-2.325.609-3.582.609M1.211 12c0-1.564.336-3.05.935-4.39L7.29 21.709C3.694 19.96 1.212 16.271 1.211 12M12 0C5.385 0 0 5.385 0 12s5.385 12 12 12 12-5.385 12-12S18.615 0 12 0"],"shopify":["Shopify","#7AB55C","M15.337 23.979l7.216-1.561s-2.604-17.613-2.625-17.73c-.018-.116-.114-.192-.211-.192s-1.929-.136-1.929-.136-1.275-1.274-1.439-1.411c-.045-.037-.075-.057-.121-.074l-.914 21.104h.023zM11.71 11.305s-.81-.424-1.774-.424c-1.447 0-1.504.906-1.504 1.141 0 1.232 3.24 1.715 3.24 4.629 0 2.295-1.44 3.76-3.406 3.76-2.354 0-3.54-1.465-3.54-1.465l.646-2.086s1.245 1.066 2.28 1.066c.675 0 .975-.545.975-.932 0-1.619-2.654-1.694-2.654-4.359-.034-2.237 1.571-4.416 4.827-4.416 1.257 0 1.875.361 1.875.361l-.945 2.715-.02.01zM11.17.83c.136 0 .271.038.405.135-.984.465-2.064 1.639-2.508 3.992-.656.213-1.293.405-1.889.578C7.697 3.75 8.951.84 11.17.84V.83zm1.235 2.949v.135c-.754.232-1.583.484-2.394.736.466-1.777 1.333-2.645 2.085-2.971.193.501.309 1.176.309 2.1zm.539-2.234c.694.074 1.141.867 1.429 1.755-.349.114-.735.231-1.158.366v-.252c0-.752-.096-1.371-.271-1.871v.002zm2.992 1.289c-.02 0-.06.021-.078.021s-.289.075-.714.21c-.423-1.233-1.176-2.37-2.508-2.37h-.115C12.135.209 11.669 0 11.265 0 8.159 0 6.675 3.877 6.21 5.846c-1.194.365-2.063.636-2.16.674-.675.213-.694.232-.772.87-.075.462-1.83 14.063-1.83 14.063L15.009 24l.927-21.166z"],"webflow":["Webflow","#146EF5","m24 4.515-7.658 14.97H9.149l3.205-6.204h-.144C9.566 16.713 5.621 18.973 0 19.485v-6.118s3.596-.213 5.71-2.435H0V4.515h6.417v5.278l.144-.001 2.622-5.277h4.854v5.244h.144l2.72-5.244H24Z"],"squarespace":["Squarespace","#000000","M22.655 8.719c-1.802-1.801-4.726-1.801-6.564 0l-7.351 7.35c-.45.45-.45 1.2 0 1.65.45.449 1.2.449 1.65 0l7.351-7.351c.899-.899 2.362-.899 3.264 0 .9.9.9 2.364 0 3.264l-7.239 7.239c.9.899 2.362.899 3.263 0l5.589-5.589c1.836-1.838 1.836-4.763.037-6.563zm-2.475 2.437c-.451-.45-1.201-.45-1.65 0l-7.354 7.389c-.9.899-2.361.899-3.262 0-.45-.45-1.2-.45-1.65 0s-.45 1.2 0 1.649c1.801 1.801 4.726 1.801 6.564 0l7.351-7.35c.449-.487.449-1.239.001-1.688zm-2.439-7.35c-1.801-1.801-4.726-1.801-6.564 0l-7.351 7.351c-.45.449-.45 1.199 0 1.649s1.2.45 1.65 0l7.395-7.351c.9-.899 2.371-.899 3.27 0 .451.45 1.201.45 1.65 0 .421-.487.421-1.199-.029-1.649h-.021zm-2.475 2.437c-.45-.45-1.2-.45-1.65 0l-7.351 7.389c-.899.9-2.363.9-3.265 0-.9-.899-.9-2.363 0-3.264l7.239-7.239c-.9-.9-2.362-.9-3.263 0L1.35 8.719c-1.8 1.8-1.8 4.725 0 6.563 1.801 1.801 4.725 1.801 6.564 0l7.35-7.351c.451-.488.451-1.238 0-1.688h.002z"],"wix":["Wix","#0C6EFC","m0 7.354 2.113 9.292h.801a1.54 1.54 0 0 0 1.506-1.218l1.351-6.34a.171.171 0 0 1 .167-.137c.08 0 .15.058.167.137l1.352 6.34a1.54 1.54 0 0 0 1.506 1.218h.805l2.113-9.292h-.565c-.62 0-1.159.43-1.296 1.035l-1.26 5.545-1.106-5.176a1.76 1.76 0 0 0-2.19-1.324c-.639.176-1.113.716-1.251 1.365l-1.094 5.127-1.26-5.537A1.33 1.33 0 0 0 .563 7.354H0zm13.992 0a.951.951 0 0 0-.951.95v8.342h.635a.952.952 0 0 0 .951-.95V7.353h-.635zm1.778 0 3.158 4.66-3.14 4.632h1.325c.368 0 .712-.181.918-.486l1.756-2.59a.12.12 0 0 1 .197 0l1.754 2.59c.206.305.55.486.918.486h1.326l-3.14-4.632L24 7.354h-1.326c-.368 0-.712.181-.918.486l-1.772 2.617a.12.12 0 0 1-.197 0L18.014 7.84a1.108 1.108 0 0 0-.918-.486H15.77z"],"googleanalytics":["Google Analytics","#E37400","M22.84 2.9982v17.9987c.0086 1.6473-1.3197 2.9897-2.967 2.9984a2.9808 2.9808 0 01-.3677-.0208c-1.528-.226-2.6477-1.5558-2.6105-3.1V3.1204c-.0369-1.5458 1.0856-2.8762 2.6157-3.1 1.6361-.1915 3.1178.9796 3.3093 2.6158.014.1201.0208.241.0202.3619zM4.1326 18.0548c-1.6417 0-2.9726 1.331-2.9726 2.9726C1.16 22.6691 2.4909 24 4.1326 24s2.9726-1.3309 2.9726-2.9726-1.331-2.9726-2.9726-2.9726zm7.8728-9.0098c-.0171 0-.0342 0-.0513.0003-1.6495.0904-2.9293 1.474-2.891 3.1256v7.9846c0 2.167.9535 3.4825 2.3505 3.763 1.6118.3266 3.1832-.7152 3.5098-2.327.04-.1974.06-.3983.0593-.5998v-8.9585c.003-1.6474-1.33-2.9852-2.9773-2.9882z"],"googlesearchconsole":["Search Console","#458CF5","M8.548 1.156L6.832 2.872v1.682h1.716zm0 3.398v.035H6.832v-.035H3.386L0 7.844v3.577h2.826V8.94c0-.525.429-.954.954-.954h16.476c.525 0 .954.43.954.954v2.48h2.754V7.844l-3.386-3.29H17.3v.035h-1.717v-.035zm7.035 0H17.3V2.872l-1.717-1.716zM8.679 1.188V2.84h6.773V1.188zm11.471 7.07a.834.834 0 00-.132.01l-.543.002c-5.216.014-10.432-.008-15.648.01-.435-.063-.794.436-.716.883v2.264h17.812c-.016-.888.045-1.782-.034-2.666-.104-.342-.427-.502-.739-.502zm-15.422.634a.689.698 0 01.689.698.689.698 0 01-.689.697.689.698 0 01-.688-.697.689.698 0 01.688-.698zm2.134 0a.689.698 0 01.689.698.689.698 0 01-.689.697.689.698 0 01-.688-.697.689.698 0 01.688-.698zM.036 11.645v9.156c0 1.05.858 1.908 1.907 1.908h.883V11.645zm21.174 0v11.064h.882c1.05 0 1.908-.858 1.908-1.908v-9.156zM4.057 13.133v6.85h6.137v-6.85zm13.243.021v3.777l-1.708.977-1.708-.977v-3.758a4.006 4.006 0 000 7.23v2.441h3.457v-2.442a4.006 4.006 0 00-.041-7.248zm-13.243 8.26v1.43h7.925v-1.43z"],"googleads":["Google Ads","#4285F4","M3.9998 22.9291C1.7908 22.9291 0 21.1383 0 18.9293s1.7908-3.9998 3.9998-3.9998 3.9998 1.7908 3.9998 3.9998-1.7908 3.9998-3.9998 3.9998zm19.4643-6.0004L15.4632 3.072C14.3586 1.1587 11.9121.5028 9.9988 1.6074S7.4295 5.1585 8.5341 7.0718l8.0009 13.8567c1.1046 1.9133 3.5511 2.5679 5.4644 1.4646 1.9134-1.1046 2.568-3.5511 1.4647-5.4644zM7.5137 4.8438L1.5645 15.1484A4.5 4.5 0 0 1 4 14.4297c2.5597-.0075 4.6248 2.1585 4.4941 4.7148l3.2168-5.5723-3.6094-6.25c-.4499-.7793-.6322-1.6394-.5878-2.4784z"],"meta":["Meta Ads","#0467DF","M6.915 4.03c-1.968 0-3.683 1.28-4.871 3.113C.704 9.208 0 11.883 0 14.449c0 .706.07 1.369.21 1.973a6.624 6.624 0 0 0 .265.86 5.297 5.297 0 0 0 .371.761c.696 1.159 1.818 1.927 3.593 1.927 1.497 0 2.633-.671 3.965-2.444.76-1.012 1.144-1.626 2.663-4.32l.756-1.339.186-.325c.061.1.121.196.183.3l2.152 3.595c.724 1.21 1.665 2.556 2.47 3.314 1.046.987 1.992 1.22 3.06 1.22 1.075 0 1.876-.355 2.455-.843a3.743 3.743 0 0 0 .81-.973c.542-.939.861-2.127.861-3.745 0-2.72-.681-5.357-2.084-7.45-1.282-1.912-2.957-2.93-4.716-2.93-1.047 0-2.088.467-3.053 1.308-.652.57-1.257 1.29-1.82 2.05-.69-.875-1.335-1.547-1.958-2.056-1.182-.966-2.315-1.303-3.454-1.303zm10.16 2.053c1.147 0 2.188.758 2.992 1.999 1.132 1.748 1.647 4.195 1.647 6.4 0 1.548-.368 2.9-1.839 2.9-.58 0-1.027-.23-1.664-1.004-.496-.601-1.343-1.878-2.832-4.358l-.617-1.028a44.908 44.908 0 0 0-1.255-1.98c.07-.109.141-.224.211-.327 1.12-1.667 2.118-2.602 3.358-2.602zm-10.201.553c1.265 0 2.058.791 2.675 1.446.307.327.737.871 1.234 1.579l-1.02 1.566c-.757 1.163-1.882 3.017-2.837 4.338-1.191 1.649-1.81 1.817-2.486 1.817-.524 0-1.038-.237-1.383-.794-.263-.426-.464-1.13-.464-2.046 0-2.221.63-4.535 1.66-6.088.454-.687.964-1.226 1.533-1.533a2.264 2.264 0 0 1 1.088-.285z"],"godaddy":["GoDaddy","#1BDBDB","M20.702 2.29c-2.494-1.554-5.778-1.187-8.706.654C9.076 1.104 5.79.736 3.3 2.29c-3.941 2.463-4.42 8.806-1.07 14.167 2.47 3.954 6.333 6.269 9.77 6.226 3.439.043 7.301-2.273 9.771-6.226 3.347-5.361 2.872-11.704-1.069-14.167zM4.042 15.328a12.838 12.838 0 01-1.546-3.541 10.12 10.12 0 01-.336-3.338c.15-1.98.956-3.524 2.27-4.345 1.315-.822 3.052-.87 4.903-.137.281.113.556.24.825.382A15.11 15.11 0 007.5 7.54c-2.035 3.255-2.655 6.878-1.945 9.765a13.247 13.247 0 01-1.514-1.98zm17.465-3.541a12.866 12.866 0 01-1.547 3.54 13.25 13.25 0 01-1.513 1.984c.635-2.589.203-5.76-1.353-8.734a.39.39 0 00-.563-.153l-4.852 3.032a.397.397 0 00-.126.546l.712 1.139a.395.395 0 00.547.126l3.145-1.965c.101.306.203.606.28.916.296 1.086.41 2.214.335 3.337-.15 1.982-.956 3.525-2.27 4.347a4.437 4.437 0 01-2.25.65h-.101a4.432 4.432 0 01-2.25-.65c-1.314-.822-2.121-2.365-2.27-4.347-.074-1.123.039-2.251.335-3.337a13.212 13.212 0 014.05-6.482 10.148 10.148 0 012.849-1.765c1.845-.733 3.586-.685 4.9.137 1.316.822 2.122 2.365 2.271 4.345a10.146 10.146 0 01-.33 3.334z"],"cloudflare":["Cloudflare","#F38020","M16.5088 16.8447c.1475-.5068.0908-.9707-.1553-1.3154-.2246-.3164-.6045-.499-1.0615-.5205l-8.6592-.1123a.1559.1559 0 0 1-.1333-.0713c-.0283-.042-.0351-.0986-.021-.1553.0278-.084.1123-.1484.2036-.1562l8.7359-.1123c1.0351-.0489 2.1601-.8868 2.5537-1.9136l.499-1.3013c.0215-.0561.0293-.1128.0147-.168-.5625-2.5463-2.835-4.4453-5.5499-4.4453-2.5039 0-4.6284 1.6177-5.3876 3.8614-.4927-.3658-1.1187-.5625-1.794-.499-1.2026.119-2.1665 1.083-2.2861 2.2856-.0283.31-.0069.6128.0635.894C1.5683 13.171 0 14.7754 0 16.752c0 .1748.0142.3515.0352.5273.0141.083.0844.1475.1689.1475h15.9814c.0909 0 .1758-.0645.2032-.1553l.12-.4268zm2.7568-5.5634c-.0771 0-.1611 0-.2383.0112-.0566 0-.1054.0415-.127.0976l-.3378 1.1744c-.1475.5068-.0918.9707.1543 1.3164.2256.3164.6055.498 1.0625.5195l1.8437.1133c.0557 0 .1055.0263.1329.0703.0283.043.0351.1074.0214.1562-.0283.084-.1132.1485-.204.1553l-1.921.1123c-1.041.0488-2.1582.8867-2.5527 1.914l-.1406.3585c-.0283.0713.0215.1416.0986.1416h6.5977c.0771 0 .1474-.0489.169-.126.1122-.4082.1757-.837.1757-1.2803 0-2.6025-2.125-4.727-4.7344-4.727"],"namecheap":["Namecheap","#DE3723","M17.295 17.484c.227.403.57.728.985.931-.309.15-.647.229-.99.232h-3.068a2.26 2.26 0 0 1-1.957-1.143L6.705 6.511a2.27 2.27 0 0 0-.974-.922c.309-.153.652-.233.997-.232h3.05c.81.003 1.558.438 1.959 1.143l5.558 10.984zm-9.329-7.392L6.269 6.755c-.209-.392-.582-.657-.984-.829-.204.165-.391.35-.522.581-.184.349-4.391 8.648-4.569 8.987a2.245 2.245 0 0 0 4.016 1.999l3.756-7.401zm15.846-1.593a2.245 2.245 0 0 0-1.162-2.955v-.001a2.243 2.243 0 0 0-.892-.187l-.003-.011c-.816 0-1.569.443-1.965 1.157l-3.749 7.414 1.689 3.323c.213.399.59.664.998.839.252-.2.473-.444.605-.742l4.479-8.837z"],"googledrive":["Google Drive","#4285F4","M12.01 1.485c-2.082 0-3.754.02-3.743.047.01.02 1.708 3.001 3.774 6.62l3.76 6.574h3.76c2.081 0 3.753-.02 3.742-.047-.005-.02-1.708-3.001-3.775-6.62l-3.76-6.574zm-4.76 1.73a789.828 789.861 0 0 0-3.63 6.319L0 15.868l1.89 3.298 1.885 3.297 3.62-6.335 3.618-6.33-1.88-3.287C8.1 4.704 7.255 3.22 7.25 3.214zm2.259 12.653-.203.348c-.114.198-.96 1.672-1.88 3.287a423.93 423.948 0 0 1-1.698 2.97c-.01.026 3.24.042 7.222.042h7.244l1.796-3.157c.992-1.734 1.85-3.23 1.906-3.323l.104-.167h-7.249z"],"dropbox":["Dropbox","#0061FF","M6 1.807L0 5.629l6 3.822 6.001-3.822L6 1.807zM18 1.807l-6 3.822 6 3.822 6-3.822-6-3.822zM0 13.274l6 3.822 6.001-3.822L6 9.452l-6 3.822zM18 9.452l-6 3.822 6 3.822 6-3.822-6-3.822zM6 18.371l6.001 3.822 6-3.822-6-3.822L6 18.371z"],"notion":["Notion","#000000","M4.459 4.208c.746.606 1.026.56 2.428.466l13.215-.793c.28 0 .047-.28-.046-.326L17.86 1.968c-.42-.326-.981-.7-2.055-.607L3.01 2.295c-.466.046-.56.28-.374.466zm.793 3.08v13.904c0 .747.373 1.027 1.214.98l14.523-.84c.841-.046.935-.56.935-1.167V6.354c0-.606-.233-.933-.748-.887l-15.177.887c-.56.047-.747.327-.747.933zm14.337.745c.093.42 0 .84-.42.888l-.7.14v10.264c-.608.327-1.168.514-1.635.514-.748 0-.935-.234-1.495-.933l-4.577-7.186v6.952L12.21 19s0 .84-1.168.84l-3.222.186c-.093-.186 0-.653.327-.746l.84-.233V9.854L7.822 9.76c-.094-.42.14-1.026.793-1.073l3.456-.233 4.764 7.279v-6.44l-1.215-.139c-.093-.514.28-.887.747-.933zM1.936 1.035l13.31-.98c1.634-.14 2.055-.047 3.082.7l4.249 2.986c.7.513.934.653.934 1.213v16.378c0 1.026-.373 1.634-1.68 1.726l-15.458.934c-.98.047-1.448-.093-1.962-.747l-3.129-4.06c-.56-.747-.793-1.306-.793-1.96V2.667c0-.839.374-1.54 1.447-1.632z"],"figma":["Figma","#F24E1E","M15.852 8.981h-4.588V0h4.588c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.491-4.49 4.491zM12.735 7.51h3.117c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-3.117V7.51zm0 1.471H8.148c-2.476 0-4.49-2.014-4.49-4.49S5.672 0 8.148 0h4.588v8.981zm-4.587-7.51c-1.665 0-3.019 1.355-3.019 3.019s1.354 3.02 3.019 3.02h3.117V1.471H8.148zm4.587 15.019H8.148c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h4.588v8.98zM8.148 8.981c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h3.117V8.981H8.148zM8.172 24c-2.489 0-4.515-2.014-4.515-4.49s2.014-4.49 4.49-4.49h4.588v4.441c0 2.503-2.047 4.539-4.563 4.539zm-.024-7.51a3.023 3.023 0 0 0-3.019 3.019c0 1.665 1.365 3.019 3.044 3.019 1.705 0 3.093-1.376 3.093-3.068v-2.97H8.148zm7.704 0h-.098c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h.098c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.49-4.49 4.49zm-.097-7.509c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h.098c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-.098z"],"canva":["Canva","#00C4CC","M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zM6.962 7.68c.754 0 1.337.549 1.405 1.2.069.583-.171 1.097-.822 1.406-.343.171-.48.172-.549.069-.034-.069 0-.137.069-.206.617-.514.617-.926.548-1.508-.034-.378-.308-.618-.583-.618-1.2 0-2.914 2.674-2.674 4.629.103.754.549 1.646 1.509 1.646.308 0 .65-.103.96-.24.5-.264.799-.47 1.097-.8-.073-.885.704-2.046 1.851-2.046.515 0 .926.205.96.583.068.514-.377.582-.514.582s-.378-.034-.378-.17c-.034-.138.309-.07.275-.378-.035-.206-.24-.274-.446-.274-.72 0-1.131.994-1.029 1.611.035.275.172.549.447.549.205 0 .514-.31.617-.755.068-.308.343-.514.583-.514.102 0 .17.034.205.171v.138c-.034.137-.137.548-.102.651 0 .069.034.171.17.171.092 0 .436-.18.777-.459.117-.59.253-1.298.253-1.357.034-.24.137-.48.617-.48.103 0 .171.034.205.171v.138l-.136.617c.445-.583 1.097-.994 1.508-.994.172 0 .309.102.309.274 0 .103 0 .274-.069.446-.137.377-.309.96-.412 1.474 0 .137.035.274.207.274.171 0 .685-.206 1.096-.754l.007-.004c-.002-.068-.007-.134-.007-.202 0-.411.035-.754.104-.994.068-.274.411-.514.617-.514.103 0 .205.069.205.171 0 .035 0 .103-.034.137-.137.446-.24.857-.24 1.269 0 .24.034.582.102.788 0 .034.035.069.07.069.068 0 .548-.445.89-1.028-.308-.206-.48-.549-.48-.96 0-.72.446-1.097.858-1.097.343 0 .617.24.617.72 0 .308-.103.65-.274.96h.102a.77.77 0 0 0 .584-.24.293.293 0 0 1 .134-.117c.335-.425.83-.74 1.41-.74.48 0 .924.205.959.582.068.515-.378.618-.515.618l-.002-.002c-.138 0-.377-.035-.377-.172 0-.137.309-.068.274-.376-.034-.206-.24-.275-.446-.275-.686 0-1.13.891-1.028 1.611.034.275.171.583.445.583.206 0 .515-.308.652-.754.068-.274.343-.514.583-.514.103 0 .17.034.205.171 0 .069 0 .206-.137.652-.17.308-.171.48-.137.617.034.274.171.48.309.583.034.034.068.102.068.102 0 .069-.034.138-.137.138-.034 0-.068 0-.103-.035-.514-.205-.72-.548-.789-.891-.205.24-.445.377-.72.377-.445 0-.89-.411-.96-.926a1.609 1.609 0 0 1 .075-.649c-.203.13-.422.203-.623.203h-.17c-.447.652-.927 1.098-1.27 1.303a.896.896 0 0 1-.377.104c-.068 0-.171-.035-.205-.104-.095-.152-.156-.392-.193-.667-.481.527-1.145.805-1.453.805-.343 0-.548-.206-.582-.55v-.376c.102-.754.377-1.2.377-1.337a.074.074 0 0 0-.069-.07c-.24 0-1.028.824-1.166 1.373l-.103.445c-.068.309-.377.515-.582.515-.103 0-.172-.035-.206-.172v-.137l.046-.233c-.435.31-.87.508-1.075.508-.308 0-.48-.172-.514-.412-.206.274-.445.412-.754.412-.352 0-.696-.24-.862-.593-.244.275-.523.553-.852.764-.48.309-1.028.549-1.68.549-.582 0-1.097-.309-1.371-.583-.412-.377-.651-.96-.686-1.509-.205-1.68.823-3.84 2.4-4.8.378-.205.755-.343 1.132-.343zm9.77 3.291c-.104 0-.172.172-.172.343 0 .274.137.583.309.755a1.74 1.74 0 0 0 .102-.583c0-.343-.137-.515-.24-.515z"],"googlecalendar":["Google Calendar","#4285F4","M18.316 5.684H24v12.632h-5.684V5.684zM5.684 24h12.632v-5.684H5.684V24zM18.316 5.684V0H1.895A1.894 1.894 0 0 0 0 1.895v16.421h5.684V5.684h12.632zm-7.207 6.25v-.065c.272-.144.5-.349.687-.617s.279-.595.279-.982c0-.379-.099-.72-.3-1.025a2.05 2.05 0 0 0-.832-.714 2.703 2.703 0 0 0-1.197-.257c-.6 0-1.094.156-1.481.467-.386.311-.65.671-.793 1.078l1.085.452c.086-.249.224-.461.413-.633.189-.172.445-.257.767-.257.33 0 .602.088.816.264a.86.86 0 0 1 .322.703c0 .33-.12.589-.36.778-.24.19-.535.284-.886.284h-.567v1.085h.633c.407 0 .748.109 1.02.327.272.218.407.499.407.843 0 .336-.129.614-.387.832s-.565.327-.924.327c-.351 0-.651-.103-.897-.311-.248-.208-.422-.502-.521-.881l-1.096.452c.178.616.505 1.082.977 1.401.472.319.984.478 1.538.477a2.84 2.84 0 0 0 1.293-.291c.382-.193.684-.458.902-.794.218-.336.327-.72.327-1.149 0-.429-.115-.797-.344-1.105a2.067 2.067 0 0 0-.881-.689zm2.093-1.931l.602.913L15 10.045v5.744h1.187V8.446h-.827l-2.158 1.557zM22.105 0h-3.289v5.184H24V1.895A1.894 1.894 0 0 0 22.105 0zm-3.289 23.5l4.684-4.684h-4.684V23.5zM0 22.105C0 23.152.848 24 1.895 24h3.289v-5.184H0v3.289z"],"gmail":["Gmail","#EA4335","M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"],"slack":["Slack","#4A154B","M5.042 15.165a2.528 2.528 0 0 1-2.52 2.523A2.528 2.528 0 0 1 0 15.165a2.527 2.527 0 0 1 2.522-2.52h2.52v2.52zM6.313 15.165a2.527 2.527 0 0 1 2.521-2.52 2.527 2.527 0 0 1 2.521 2.52v6.313A2.528 2.528 0 0 1 8.834 24a2.528 2.528 0 0 1-2.521-2.522v-6.313zM8.834 5.042a2.528 2.528 0 0 1-2.521-2.52A2.528 2.528 0 0 1 8.834 0a2.528 2.528 0 0 1 2.521 2.522v2.52H8.834zM8.834 6.313a2.528 2.528 0 0 1 2.521 2.521 2.528 2.528 0 0 1-2.521 2.521H2.522A2.528 2.528 0 0 1 0 8.834a2.528 2.528 0 0 1 2.522-2.521h6.312zM18.956 8.834a2.528 2.528 0 0 1 2.522-2.521A2.528 2.528 0 0 1 24 8.834a2.528 2.528 0 0 1-2.522 2.521h-2.522V8.834zM17.688 8.834a2.528 2.528 0 0 1-2.523 2.521 2.527 2.527 0 0 1-2.52-2.521V2.522A2.527 2.527 0 0 1 15.165 0a2.528 2.528 0 0 1 2.523 2.522v6.312zM15.165 18.956a2.528 2.528 0 0 1 2.523 2.522A2.528 2.528 0 0 1 15.165 24a2.527 2.527 0 0 1-2.52-2.522v-2.522h2.52zM15.165 17.688a2.527 2.527 0 0 1-2.52-2.523 2.526 2.526 0 0 1 2.52-2.52h6.313A2.527 2.527 0 0 1 24 15.165a2.528 2.528 0 0 1-2.522 2.523h-6.313z"],"stripe":["Stripe","#635BFF","M13.976 9.15c-2.172-.806-3.356-1.426-3.356-2.409 0-.831.683-1.305 1.901-1.305 2.227 0 4.515.858 6.09 1.631l.89-5.494C18.252.975 15.697 0 12.165 0 9.667 0 7.589.654 6.104 1.872 4.56 3.147 3.757 4.992 3.757 7.218c0 4.039 2.467 5.76 6.476 7.219 2.585.92 3.445 1.574 3.445 2.583 0 .98-.84 1.545-2.354 1.545-1.875 0-4.965-.921-6.99-2.109l-.9 5.555C5.175 22.99 8.385 24 11.714 24c2.641 0 4.843-.624 6.328-1.813 1.664-1.305 2.525-3.236 2.525-5.732 0-4.128-2.524-5.851-6.594-7.305h.003z"],"quickbooks":["QuickBooks","#2CA01C","M12 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0zm.642 4.1335c.9554 0 1.7296.776 1.7296 1.7332v9.0667h1.6c1.614 0 2.9275-1.3156 2.9275-2.933 0-1.6173-1.3136-2.9333-2.9276-2.9333h-.6654V7.3334h.6654c2.5722 0 4.6577 2.0897 4.6577 4.667 0 2.5774-2.0855 4.6666-4.6577 4.6666H12.642zM7.9837 7.333h3.3291v12.533c-.9555 0-1.73-.7759-1.73-1.7332V9.0662H7.9837c-1.6146 0-2.9277 1.316-2.9277 2.9334 0 1.6175 1.3131 2.9333 2.9277 2.9333h.6654v1.7332h-.6654c-2.5725 0-4.6577-2.0892-4.6577-4.6665 0-2.5771 2.0852-4.6666 4.6577-4.6666Z"]};
+  var GROUPS = [['AI', 'Runs on API keys, yours or ours', ['claude', 'openai', 'googlegemini', 'perplexity']], ['CRM and email', 'Leads and campaigns', ['hubspot', 'salesforce', 'zoho', 'mailchimp']],
+    ['Website and store', 'Where pages publish', ['wordpress', 'shopify', 'webflow', 'squarespace', 'wix']], ['Analytics and ads', 'Visits, search and spend', ['googleanalytics', 'googlesearchconsole', 'googleads', 'meta']],
+    ['Domain and hosting', 'Launch day', ['godaddy', 'cloudflare', 'namecheap']], ['Files and design', 'What work is built from', ['googledrive', 'dropbox', 'notion', 'figma', 'canva']],
+    ['Calendar and mail', 'Meetings and deadlines', ['googlecalendar', 'gmail', 'slack']], ['Payments and books', 'Invoices and spend', ['stripe', 'quickbooks']]];
+  var FLOAT = [['googleanalytics', 30, 30, 190], ['googlesearchconsole', 50, 22, 240], ['googlecalendar', 45, 48, 300], ['hubspot', 70, 34, 160], ['wordpress', 25, 58, 230], ['claude', 14, 18, 110],
+    ['openai', 74, 12, 90], ['shopify', 64, 60, 210], ['stripe', 40, 72, 150], ['mailchimp', 80, 54, 120], ['salesforce', 60, 82, 90], ['figma', 88, 28, 70], ['googlegemini', 40, 4, 60]];
+  var B = 'M 40 150 L 40 70 A 26 26 0 0 1 66 44 L 150 44', F = 'M 160 52 L 160 132 A 26 26 0 0 1 134 158 L 50 158';
+  var CSS = '.tcs{--tcs-ink:#201E1D;--tcs-ink2:#615C58;--tcs-ink3:#736D68;--tcs-line:#E7E4E1;--tcs-paper:#FFFFFF;--tcs-forest:#0E5040;position:relative;height:620px;overflow-x:clip;overflow-y:visible;background:transparent;perspective:1500px;perspective-origin:50% 40%;isolation:isolate}' +
+    '.tcs::before{content:"";position:absolute;left:30%;right:8%;top:22%;bottom:4%;border-radius:50%;filter:blur(40px);z-index:-1;pointer-events:none;background:radial-gradient(closest-side,rgba(155,235,88,.20),rgba(155,235,88,0))}' +
+    
+    
+    '.tcs-rig{--S:600px;--rx:0deg;--ry:0deg;position:absolute;width:var(--S);height:var(--S);left:58%;top:52%;transform-style:preserve-3d;transform:translate(-50%,-50%) rotateX(calc(34deg + var(--ry))) rotateY(calc(-24deg + var(--rx))) rotateZ(17deg);transition:transform .5s cubic-bezier(.2,.8,.2,1)}' +
+    '.tcs-br{position:absolute;inset:0;transform-style:preserve-3d}.tcs-br.f{transform:translateZ(44px)}' +
+    '.tcs-br svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.tcs-br path{fill:none;stroke-width:30;stroke-linejoin:round}' +
+    '.tcs-sh{position:absolute;inset:8%;border-radius:22%;background:radial-gradient(closest-side,rgba(14,40,30,.22),rgba(14,40,30,0));transform:translateZ(-60px);filter:blur(18px)}' +
+    '.tcs-t{position:absolute;width:10.5%;aspect-ratio:1;transform-style:preserve-3d}.tcs-t .b{position:absolute;inset:0;transform-style:preserve-3d;animation:tcsbob 7s ease-in-out infinite}' +
+    '.tcs-t .x{position:absolute;inset:0;border-radius:24%;transform:translateZ(-9px);background:rgba(14,40,30,.28)}' +
+    '.tcs-l{position:absolute;inset:0;border-radius:24%;display:grid;place-items:center;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),inset 0 -6px 12px rgba(0,0,0,.12),0 22px 34px -10px rgba(14,40,30,.38)}' +
+    '.tcs-l::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(150deg,rgba(255,255,255,.42),rgba(255,255,255,0) 46%)}.tcs-l svg{width:50%;height:50%}' +
+    '.tcs-t.live .tcs-l{box-shadow:inset 0 1px 0 rgba(255,255,255,.45),inset 0 -6px 12px rgba(0,0,0,.12),0 0 0 3px #fff,0 0 0 6px #3FBB63,0 22px 34px -10px rgba(14,40,30,.38)}' +
+    '.tcs-t.soon .tcs-l{filter:saturate(.55) brightness(1.04)}' +
+    '@keyframes tcsbob{0%,100%{transform:translateZ(0)}50%{transform:translateZ(16px)}}@media (prefers-reduced-motion:reduce){.tcs-t .b{animation:none}.tcs-rig{transition:none}}' +
+    '.tcs-cat{display:grid;gap:22px}.tcs-g h3{margin:0 0 10px;font-size:14px;font-weight:600;color:var(--tcs-ink,#201E1D);display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}.tcs-g h3 span{font-size:12.5px;font-weight:400;color:#736D68}' +
+    '.tcs-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}' +
+    '.tcs-c{border:1px solid #E7E4E1;border-radius:12px;padding:11px 13px;display:flex;align-items:center;gap:11px;background:#fff}' +
+    '.tcs-c .tcs-m{position:relative;width:28px;height:28px;border-radius:8px;display:grid;place-items:center;flex:none}.tcs-c .tcs-m svg{width:15px;height:15px}' +
+    '.tcs-c.soon .tcs-m{opacity:.62;filter:saturate(.6)}.tcs-c .n{min-width:0;flex:1}.tcs-c b{display:block;font-size:13.5px;font-weight:500;color:#201E1D}.tcs-c.soon b{color:#615C58}' +
+    '.tcs-c small{display:block;font-size:11.5px;color:#736D68;margin-top:1px}.tcs-c.live small{color:#17663F;font-weight:500}' +
+    '.tcs-sw{width:38px;height:22px;border-radius:999px;background:#EDEBE7;position:relative;flex:none}.tcs-sw::after{content:"";position:absolute;top:2px;left:2px;width:18px;height:18px;border-radius:50%;background:#F8F7F5}' +
+    '.tcs-c.live .tcs-sw{background:#0E5040}.tcs-c.live .tcs-sw::after{left:18px;background:#fff}' +
+    '@media (max-width:720px){.tcs{height:360px}.tcs-rig{--S:340px;left:54%;top:50%}.tcs-cards{grid-template-columns:1fr}}';
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function lum(h) { var r = parseInt(h.slice(1, 3), 16) / 255, g = parseInt(h.slice(3, 5), 16) / 255, b = parseInt(h.slice(5, 7), 16) / 255; return .2126 * r + .7152 * g + .0722 * b; }
+  function mark(k, cls) { var x = LG[k]; if (!x) return ''; return '<span class="' + cls + '" style="background:' + x[1] + '" title="' + esc(x[0]) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="' + (lum(x[1]) > .72 ? '#1A1A1A' : '#fff') + '" d="' + x[2] + '"/></svg></span>'; }
+  function mix(a, b, t) { var p = function (h, o) { return parseInt(h.slice(o, o + 2), 16); }; return '#' + [1, 3, 5].map(function (o) { return Math.round(p(a, o) + (p(b, o) - p(a, o)) * t).toString(16).padStart(2, '0'); }).join(''); }
+  function bracket(d, cls, face, side) { var out = '', n = 16;
+    for (var i = n; i >= 1; i--) out += '<svg viewBox="0 0 200 200" aria-hidden="true" style="transform:translateZ(' + (-i * 2.4).toFixed(1) + 'px)"><path d="' + d + '" stroke="' + mix(side[0], side[1], 1 - i / n) + '"/></svg>';
+    return '<div class="tcs-br ' + cls + '">' + out + '<svg viewBox="0 0 200 200" aria-hidden="true"><defs><linearGradient id="tcs-' + cls + '" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="' + face[0] + '"/><stop offset="1" stop-color="' + face[1] + '"/></linearGradient></defs><path d="' + d + '" stroke="url(#tcs-' + cls + ')"/></svg></div>'; }
+  function css() { if (document.getElementById('tcsCss')) return; var st = document.createElement('style'); st.id = 'tcsCss'; st.textContent = CSS; document.head.appendChild(st); }
+  function html(o) { css(); o = o || {}; var live = o.live || {};
+    var tiles = FLOAT.map(function (t, n) { return '<span class="tcs-t ' + (live[t[0]] ? 'live' : 'soon') + '" style="left:' + t[1] + '%;top:' + t[2] + '%;transform:translateZ(' + t[3] + 'px)"><span class="b" style="animation-delay:-' + (n * 0.9).toFixed(1) + 's"><span class="x"></span>' + mark(t[0], 'tcs-l') + '</span></span>'; }).join('');
+    return '<div class="tcs' + (o.cls ? ' ' + o.cls : '') + '" data-tcs role="img" aria-label="The Tangible Communications mark with the tools that connect to the portal: ' + esc(FLOAT.map(function (t) { return LG[t[0]][0]; }).join(', ')) + '"><div class="tcs-rig"><div class="tcs-sh"></div>' +
+      bracket(B, 'b', ['#4CC870', '#1A7A4A'], ['#0A3B2F', '#1E7F5C']) + bracket(F, 'f', ['#D4F79E', '#8FE04E'], ['#3C8A2A', '#7CCB44']) + tiles + '</div></div>'; }
+  function catalog(o) { css(); o = o || {}; var live = o.live || {}, skip = o.skip || [];
+    return '<div class="tcs-cat">' + GROUPS.map(function (g) { var ks = g[2].filter(function (k) { return skip.indexOf(k) < 0; }); if (!ks.length) return '';
+      return '<div class="tcs-g"><h3>' + esc(g[0]) + '<span>' + esc(g[1]) + '</span></h3><div class="tcs-cards">' + ks.map(function (k) { var on = !!live[k];
+        return '<div class="tcs-c ' + (on ? 'live' : 'soon') + '">' + mark(k, 'tcs-m') + '<span class="n"><b>' + esc(LG[k][0]) + '</b><small>' + (on ? 'Works today' : 'Coming soon') + '</small></span><span class="tcs-sw" aria-hidden="true"></span></div>'; }).join('') + '</div></div>'; }).join('') + '</div>'; }
+  function bind(root) { (root || document).addEventListener('pointermove', function (e) { var st = e.target.closest && e.target.closest('[data-tcs]'); if (!st) return; var r = st.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5, rig = st.querySelector('.tcs-rig');
+    rig.style.setProperty('--rx', (x * 8).toFixed(2) + 'deg'); rig.style.setProperty('--ry', (-y * 6).toFixed(2) + 'deg'); }); }
+  function count() { var all = [].concat.apply([], GROUPS.map(function (g) { return g[2]; })); return all.length; }
+  window.TC_STAGE = { data: LG, html: html, catalog: catalog, bind: bind, count: count, logo: function (k) { return mark(k, 'tcs-m'); } };
+})();
+
+</script>
+<script>
+(function(){
+  var B1 = 'M 40 150 L 40 70 A 26 26 0 0 1 66 44 L 150 44';   // the back bracket: left side and top
+  var B2 = 'M 160 52 L 160 132 A 26 26 0 0 1 134 158 L 50 158'; // the front bracket: right side and bottom
+  var LEN = 206; // each bracket's path length, for the draw-on animation
+  var JOBS = ['designer', 'copywriter', 'checker', 'leads', 'books', 'developer', 'advisor', 'ux', 'none'];
+  var JOB_WORDS = { designer: 'Designer', copywriter: 'Copywriter', checker: 'Checker', leads: 'Lead finder', books: 'Bookkeeper', developer: 'Developer', advisor: 'Business advisor', ux: 'How it feels to use', none: 'Someone else' };
+  var n = 0;
+
+  function face(spec, o){
+    spec = spec || {}; o = o || {};
+    var job = JOBS.indexOf(spec.job) >= 0 ? spec.job : 'none';
+    var eyes = ['dot', 'ring', 'bar'].indexOf(spec.eyes) >= 0 ? spec.eyes : 'dot';
+    var mouth = ['smile', 'line', 'flat', 'grin'].indexOf(spec.mouth) >= 0 ? spec.mouth : 'smile';
+    var size = o.size || 40, small = size < 40, dark = !!o.dark, swap = spec.tone === 'b' && !dark;
+    var id = 'tf' + (++n) + '_';
+    var light = 'url(#' + id + 'l)', deep = 'url(#' + id + 'd)';
+    var ink = dark ? 'rgba(255,255,255,.88)' : '#0E5040'; // eyes, mouth, glasses: ink on the surface
+    var obj = dark ? '#9BEB58' : ink;                      // solid objects on a piece: the beret, the pencil, the tie
+    var acc = dark ? 'rgba(255,255,255,.78)' : light;   // the small pop on a piece
+    var accFlat = dark ? '#FFFFFF' : '#3FBB63';
+    var plate = dark ? 'rgba(30,127,92,.5)' : 'rgba(155,235,88,.16)';
+    var back = dark ? '#FFFFFF' : (swap ? light : deep), backOp = dark ? '.45' : '1';
+    var front = swap && !dark ? deep : light;
+    var W = dark ? (small ? 10 : 7) : (small ? 13 : 8), E = dark ? (small ? 7 : 5) : (small ? 9 : 6), R = dark ? (small ? 9 : 8) : (small ? 10 : 8);
+    var p = o.parts ? function(k){ return ' class="fp fp-' + k + '"'; } : function(){ return ''; };
+
+    // where the eyes look: the UX person glances at the cursor in the corner
+    var dx = job === 'ux' ? -4 : 0, dy = job === 'ux' ? 3 : 0;
+    var ex1 = 78 + dx, ex2 = 122 + dx, ey = 96 + dy;
+    var pixel = job === 'developer' && !small;
+
+    function eye(cx){
+      if (pixel) { var d = 5, r = R * 0.5; return '<circle cx="' + (cx - d) + '" cy="' + (ey - d) + '" r="' + r + '"/><circle cx="' + (cx + d) + '" cy="' + (ey - d) + '" r="' + r + '"/><circle cx="' + (cx - d) + '" cy="' + (ey + d) + '" r="' + r + '"/><circle cx="' + (cx + d) + '" cy="' + (ey + d) + '" r="' + r + '"/>'; }
+      if (eyes === 'ring') return '<circle cx="' + cx + '" cy="' + ey + '" r="' + R + '" fill="none" stroke="' + ink + '" stroke-width="' + E + '"/>';
+      if (eyes === 'bar') return '<rect x="' + (cx - 12) + '" y="' + (ey - E * 0.7) + '" width="24" height="' + (E * 1.4) + '" rx="' + (E * 0.7) + '"/>';
+      return '<circle cx="' + cx + '" cy="' + ey + '" r="' + R + '"/>';
+    }
+    var eyesSvg = '<g' + p('e') + ' fill="' + ink + '">' + eye(ex1) + eye(ex2) + '</g>';
+
+    var my = 128, mouthD = { smile: 'M86 ' + (my - 3) + ' Q100 ' + (my + 9) + ' 114 ' + (my - 3), line: 'M88 ' + my + ' L112 ' + my, flat: 'M93 ' + my + ' L107 ' + my, grin: 'M82 ' + (my - 5) + ' Q100 ' + (my + 13) + ' 118 ' + (my - 5) }[mouth];
+    var mouthSvg = '<path' + p('m') + ' d="' + mouthD + '" fill="none" stroke="' + ink + '" stroke-width="' + E + '" stroke-linecap="round"/>';
+
+    // the job's one piece
+    var piece = '';
+    if (job === 'designer') piece = '<g transform="rotate(-10 68 42)"><ellipse cx="68" cy="42" rx="38" ry="13" fill="' + obj + '"/><circle cx="72" cy="29" r="5" fill="' + obj + '"/>' + (small ? '' : '<circle cx="86" cy="43" r="5" fill="' + accFlat + '"/>') + '</g>';
+    else if (job === 'copywriter') piece = '<g transform="translate(158 46) rotate(45)"><rect x="-7" y="-44" width="14" height="48" rx="3" fill="' + obj + '"/><path d="M-7 4 L7 4 L0 17 Z" fill="' + accFlat + '"/>' + (small ? '' : '<rect x="-7" y="-50" width="14" height="7" rx="2" fill="' + accFlat + '"/>') + '</g>';
+    else if (job === 'checker') piece = '<g fill="none" stroke="' + ink + '" stroke-linecap="round"><circle cx="122" cy="96" r="18" stroke-width="' + E + '"' + (small ? '' : ' fill="' + (dark ? 'rgba(255,255,255,.08)' : 'rgba(155,235,88,.22)') + '"') + '/><path d="M135 109 L152 126" stroke-width="' + (E + 2) + '"/></g>';
+    else if (job === 'leads') piece = '<g fill="none" stroke="' + obj + '" stroke-linecap="round" stroke-width="' + E + '"><path d="M100 44 L100 22"/><circle cx="100" cy="16" r="6" fill="' + obj + '" stroke="none"/>' + (small ? '' : '<g stroke="' + accFlat + '"><path d="M108.5 7.5 A12 12 0 0 1 108.5 24.5"/><path d="M114.1 1.9 A20 20 0 0 1 114.1 30.1"/></g>') + '</g>';
+    else if (job === 'books') piece = '<path d="M44 84 Q100 46 156 84 Q100 72 44 84 Z" fill="' + obj + '"/>' + (small ? '' : '<path d="M54 78 Q100 52 146 78" fill="none" stroke="' + accFlat + '" stroke-width="3" stroke-linecap="round" opacity=".85"/>');
+    else if (job === 'developer') piece = '<g fill="none" stroke="' + ink + '" stroke-width="' + E + '"><rect x="62" y="80" width="32" height="30" rx="6"/><rect x="106" y="80" width="32" height="30" rx="6"/><path d="M94 94 L106 94"/></g>';
+    else if (job === 'advisor') piece = '<g fill="none" stroke="' + ink + '" stroke-width="' + E + '"><circle cx="78" cy="96" r="15"/><circle cx="122" cy="96" r="15"/><path d="M93 96 L107 96"/></g><path d="M100 151 L110 160 L100 169 L90 160 Z" fill="' + obj + '"/><path d="M91 168 L109 168 L106 195 L100 200 L94 195 Z" fill="' + acc + '"/>';
+    else if (job === 'ux') piece = '<g transform="translate(27 142) scale(1.35)"><path d="M0 0 L0 22 L6 17 L10 26 L14 24 L10 15 L17 15 Z" fill="' + (dark ? '#9BEB58' : '#9BEB58') + '" stroke="' + (dark ? '#0E5040' : ink) + '" stroke-width="2.4" stroke-linejoin="round"/></g>';
+
+    var svg = '<svg viewBox="0 0 200 200" aria-hidden="true">' +
+      '<defs><linearGradient id="' + id + 'l" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#3FBB63"/><stop offset="1" stop-color="#9BEB58"/></linearGradient>' +
+      '<linearGradient id="' + id + 'd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1E7F5C"/><stop offset="1" stop-color="#0E5040"/></linearGradient></defs>' +
+      '<rect' + p('p') + ' x="48" y="52" width="104" height="98" rx="20" fill="' + plate + '"/>' +
+      '<g fill="none" stroke-width="' + W + '" stroke-linecap="round" stroke-linejoin="round">' +
+      '<path' + p('b') + ' d="' + B1 + '" stroke="' + back + '" opacity="' + backOp + '"/>' +
+      '<path' + p('f') + ' d="' + B2 + '" stroke="' + front + '"/></g>' +
+      eyesSvg + mouthSvg +
+      (piece ? '<g' + p('a') + '>' + piece + '</g>' : '') + '</svg>';
+    return '<span class="tm-face' + (o.cls ? ' ' + o.cls : '') + (dark ? ' dk' : '') + '" aria-hidden="true">' + svg + '</span>';
+  }
+
+  // the few choices the Face picker offers for one job: the same person, a different look
+  var PICKS = [
+    { tone: 'a', eyes: 'dot', mouth: 'smile' }, { tone: 'a', eyes: 'ring', mouth: 'line' }, { tone: 'a', eyes: 'bar', mouth: 'flat' },
+    { tone: 'b', eyes: 'dot', mouth: 'grin' }, { tone: 'b', eyes: 'ring', mouth: 'smile' }, { tone: 'b', eyes: 'dot', mouth: 'line' }
+  ];
+  window.Faces = { face: face, JOBS: JOBS, JOB_WORDS: JOB_WORDS, PICKS: PICKS, LEN: LEN };
+})();
+</script>
+<script>
+(function(){
+  var A='M 40 150 L 40 70 A 26 26 0 0 1 66 44 L 150 44', B='M 160 52 L 160 132 A 26 26 0 0 1 134 158 L 50 158';
+  var RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // resting 3D mark (clients/v3-mark.js TCMark.html)
+  function tcm(size,o){o=o||{};var n=o.layers||16,L='';
+    for(var i=0;i<n;i++){var c=i===n-1?['#3FBB63','#9BEB58']:['#0B4537','#2E8F4E'];
+      L+='<svg viewBox="16 16 168 168" style="--i:'+(i-n/2)+';--n:'+i+'"><path d="'+A+'" stroke="'+c[0]+'"/><path d="'+B+'" stroke="'+c[1]+'"/></svg>';}
+    return '<span class="tcm'+(o.mode?' tcm-'+o.mode:'')+'" style="--s:'+size+'px" aria-hidden="true"><span class="tcm-rig">'+L+'</span></span>';}
+  document.querySelectorAll('[data-tcm]').forEach(function(el){el.outerHTML=tcm(+el.getAttribute('data-tcm'),{mode:el.getAttribute('data-mode')});});
+  var asm=document.getElementById('asmSlot');
+  function runAsm(){asm.innerHTML=tcm(160,{mode:'asm'});}
+  runAsm(); document.getElementById('asmBtn').onclick=runAsm;
+  // progress fill: stage by layer count
+  var prog=document.getElementById('progRow');
+  [['Brief',4],['Design',8],['Build',12],['Review',14],['Launch',16]].forEach(function(s){
+    var n=s[1],L='';for(var i=0;i<n;i++){var c=i===n-1?['#3FBB63','#9BEB58']:['#0B4537','#2E8F4E'];L+='<svg viewBox="16 16 168 168" style="--i:'+(i-8)+'"><path d="'+A+'" stroke="'+c[0]+'"/><path d="'+B+'" stroke="'+c[1]+'"/></svg>';}
+    prog.insertAdjacentHTML('beforeend','<div><span class="tcm" style="--s:88px" aria-hidden="true"><span class="tcm-rig">'+L+'</span></span><span class="cap">'+s[0]+' · '+n+'</span></div>');});
+  // portal Home mark (clients/v3-home.js mark2): 10 layers, no lime
+  function mix(a,b,t){a=parseInt(a.slice(1),16);b=parseInt(b.slice(1),16);var r=[16,8,0].map(function(s){var x=(a>>s)&255,y=(b>>s)&255;return Math.round(x+(y-x)*t);});return '#'+r.map(function(v){return ('0'+v.toString(16)).slice(-2);}).join('');}
+  var m2='';for(var i=0;i<10;i++){var top=i===9,t=i/8;var cb=top?'#1E7A5A':mix('#0A2E26','#0E5040',t),cf=top?'#3FBB63':mix('#1B5A38','#2E8F4E',t);
+    m2+='<svg viewBox="16 16 168 168" style="--i:'+(i-5)+'"><path d="'+A+'" stroke="'+cb+'"/><path d="'+B+'" stroke="'+cf+'"/></svg>';}
+  document.getElementById('m2Slot').innerHTML='<span class="m2" style="display:block"><span class="r" style="display:block">'+m2+'</span></span>';
+  // Connections stage
+  ['stageCover','stageMain'].forEach(function(id){var el=document.getElementById(id);if(!el||!window.TC_STAGE)return;el.innerHTML=TC_STAGE.html({live:{}});});
+  if(window.TC_STAGE)TC_STAGE.bind(document);
+  // Team faces
+  var F=document.getElementById('faces');
+  if(F&&window.Faces){[['designer','dot','smile','a','Designer',0],['copywriter','ring','line','a','Copywriter',0],['checker','ring','line','a','Checker',0],['leads','dot','smile','b','Lead finder',0],
+    ['books','bar','flat','a','Bookkeeper',1],['developer','dot','flat','a','Developer',1],['advisor','dot','smile','b','Business advisor',1],['ux','dot','grin','a','How it feels to use',1]].forEach(function(f){
+    F.insertAdjacentHTML('beforeend','<div class="'+(f[5]?'dk':'')+'">'+Faces.face({job:f[0],eyes:f[1],mouth:f[2],tone:f[3]},{size:84,dark:!!f[5]})+'<b>'+f[4]+'</b></div>');});}
+  // Studio closing mark
+  var r=document.getElementById('cmR'),v=document.getElementById('cmV'),cb=document.getElementById('cmB'),cf=document.getElementById('cmF');
+  function close(){var d=+r.value,g=9*(1-d/12);cb.setAttribute('transform','translate('+(-g)+' '+(-g)+')');cf.setAttribute('transform','translate('+g+' '+g+')');v.textContent=d+' of 12';}
+  r.oninput=close;close();
+  // rise reveal
+  var rc=document.getElementById('riseCard'),rs=rc.querySelectorAll('.rise');
+  function rise(){rs.forEach(function(e){e.classList.remove('in');});void rc.offsetWidth;requestAnimationFrame(function(){rs.forEach(function(e){e.classList.add('in');});});}
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){rise();io.disconnect();}});},{threshold:.4});io.observe(rc);}else rise();
+  document.getElementById('riseBtn').onclick=rise;
+  // ambient field (index.html #field)
+  function field(cv,cx,cy,scale,alphaK){
+    var ctx=cv.getContext('2d'),W,H,dpr=Math.min(2,devicePixelRatio||1),agents=[],next=0;
+    function size(){var b=cv.getBoundingClientRect();W=b.width;H=b.height;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);}
+    size();addEventListener('resize',size);
+    function rr(x,y,s,r){ctx.beginPath();ctx.moveTo(x-s+r,y-s);ctx.arcTo(x+s,y-s,x+s,y+s,r);ctx.arcTo(x+s,y+s,x-s,y+s,r);ctx.arcTo(x-s,y+s,x-s,y-s,r);ctx.arcTo(x-s,y-s,x+s,y-s,r);ctx.closePath();}
+    function ptOn(s,u){var p=u*8,side=Math.floor(p)%8,f=p-Math.floor(p),x,y;var q=Math.floor(u*4)%4,t=(u*4)%1;
+      if(q===0){x=-s+2*s*t;y=-s;}else if(q===1){x=s;y=-s+2*s*t;}else if(q===2){x=s-2*s*t;y=s;}else{x=-s;y=s-2*s*t;}return [x,y];}
+    function frame(t){ctx.clearRect(0,0,W,H);var X=W*cx,Y=H*cy,base=Math.min(W,H)*.10*scale,step=Math.min(W,H)*.0165*2*scale;
+      for(var i=0;i<24;i++){var f=i/23,s=base+i*step,rot=(RM?0:t)*0.000022*(1+1.2*f)+Math.sin(t*0.00009+i)*0.004;
+        ctx.save();ctx.translate(X,Y);ctx.rotate(rot);rr(0,0,s,.30*s);ctx.lineWidth=1.1;ctx.strokeStyle=(i%2?'rgba(30,127,92,':'rgba(63,187,99,')+(((1-f)*.10+.014)*alphaK)+')';ctx.stroke();ctx.restore();}
+      if(!RM){if(t>next&&agents.length<2){agents.push({ring:4+Math.floor(Math.random()*18),u:Math.random(),born:t,life:14000+Math.random()*12000,sp:(Math.random()<.5?-1:1)*(0.00002+Math.random()*0.00002)});next=t+9000+Math.random()*11000;}
+        agents=agents.filter(function(a){return t-a.born<a.life;});
+        agents.forEach(function(a){var age=(t-a.born)/a.life,al=Math.sin(Math.PI*age)*.42,i=a.ring,f=i/23,s=base+i*step,rot=t*0.000022*(1+1.2*f);
+          for(var k=0;k<5;k++){var p=ptOn(s,((a.u+a.sp*(t-a.born-k*90))%1+1)%1);ctx.save();ctx.translate(X,Y);ctx.rotate(rot);ctx.beginPath();ctx.arc(p[0],p[1],2.2-k*.3,0,7);ctx.fillStyle='rgba(155,235,88,'+(al*(1-k/5))+')';ctx.fill();ctx.restore();}});}
+      requestAnimationFrame(frame);}
+    requestAnimationFrame(frame);}
+  field(document.getElementById('bgField'),.72,.5,1,1);
+  field(document.getElementById('mField'),.5,.5,1.25,2.2);
+})();
+
+</script>
